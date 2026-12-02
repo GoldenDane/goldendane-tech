@@ -37,13 +37,18 @@ document.addEventListener('keydown', e => { if (e.key === 'Escape') setMenu(fals
   const mock = document.getElementById('mock');
   const tabs = [...mock.querySelectorAll('[role=tab]')];
   const panels = tabs.map(t => document.getElementById(t.getAttribute('aria-controls')));
-  const DUR = 7000; let i = 0, timer = null, stopped = reduce;
+  const DUR = 8000; let i = 0, timer = null, stopped = reduce;
+  // Agentic build: number the steps in each panel so CSS can play them in order.
+  panels.forEach(p => { const steps = [...p.querySelectorAll('.doc-line, .oline, .req, .mock-foot')];
+    steps.forEach((el, k) => { el.classList.add('b'); el.style.setProperty('--i', k); }); p.style.setProperty('--n', steps.length); });
+  const build = p => { if (reduce) return; p.classList.remove('build'); void p.offsetWidth; p.classList.add('build'); };
   mock.style.setProperty('--dur', DUR + 'ms');
   if (stopped) mock.classList.remove('auto');
   const show = n => {
     i = (n + tabs.length) % tabs.length;
     tabs.forEach((t, k) => { const on = k === i; t.setAttribute('aria-selected', on); t.tabIndex = on ? 0 : -1; panels[k].hidden = !on;
       const p = t.querySelector('.prog'); p.style.animation = 'none'; void p.offsetWidth; p.style.animation = ''; });
+    build(panels[i]);
   };
   const schedule = () => { clearTimeout(timer); if (!stopped && !mock.classList.contains('paused')) timer = setTimeout(() => { show(i + 1); schedule(); }, DUR); };
   const stop = () => { stopped = true; clearTimeout(timer); mock.classList.remove('auto'); };
@@ -53,9 +58,14 @@ document.addEventListener('keydown', e => { if (e.key === 'Escape') setMenu(fals
     if (d) { e.preventDefault(); stop(); show(i + d); tabs[i].focus(); }
   });
   // Pausing restarts the current step's timer on resume; the progress bar resumes from where it was.
-  mock.addEventListener('mouseenter', () => { mock.classList.add('paused'); clearTimeout(timer); });
-  mock.addEventListener('mouseleave', () => { mock.classList.remove('paused'); schedule(); });
+  mock.addEventListener('pointerenter', e => { if (e.pointerType !== 'mouse') return; mock.classList.add('paused'); clearTimeout(timer); });
+  mock.addEventListener('pointerleave', e => { if (e.pointerType !== 'mouse') return; mock.classList.remove('paused'); schedule(); });
   document.addEventListener('visibilitychange', () => { if (document.hidden) clearTimeout(timer); else schedule(); });
+  let onScreen = true;
+  if ('IntersectionObserver' in window) new IntersectionObserver(([e]) => {
+    if (e.isIntersecting === onScreen) return; onScreen = e.isIntersecting;
+    if (onScreen) { mock.classList.remove('paused'); show(i); schedule(); } else { mock.classList.add('paused'); clearTimeout(timer); }
+  }, {threshold: 0.2}).observe(mock);
   show(0); schedule();
 })();
 
