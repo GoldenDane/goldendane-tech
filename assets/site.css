@@ -412,3 +412,29 @@ footer{background:var(--night);color:var(--night-muted);border-top:1px solid var
 @media (max-width:860px){.redesign-steps{grid-template-columns:1fr;gap:20px}}
 /* Demo tabs: fit all three on narrow phones (Danish labels are long) */
 @media (max-width:440px){.mock-tabs{gap:2px;padding:6px}.mock-tab{flex:1 1 auto;font-size:12.5px;padding:8px 7px}}
+
+/* single wide card under services */
+.svc-more.one{grid-template-columns:1fr}
+
+/* proof: our own test on a public tender */
+.proof{display:grid;grid-template-columns:1.25fr .75fr;gap:20px;align-items:start}
+@media (max-width:900px){.proof{grid-template-columns:1fr}}
+.proof-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;margin:0;background:var(--line);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+@media (max-width:620px){.proof-stats{grid-template-columns:1fr}}
+.proof-stats>div{background:var(--surface);padding:26px 24px;display:grid;gap:8px;align-content:start}
+.proof-stats dt{font-family:var(--mono);font-size:clamp(34px,4vw,44px);line-height:1;color:var(--gold-ink)}
+.proof-stats dd{margin:0;font-size:15.5px;color:var(--ink-2);line-height:1.5}
+.proof-stats dd b{color:var(--ink);font-weight:600}
+.proof-side{background:var(--night);color:var(--night-text);border-radius:var(--r);padding:26px 28px;display:grid;gap:12px;align-content:start}
+.proof-side h3{color:#fff}
+.proof-side p{color:var(--night-muted);font-size:15.5px}
+.proof-side .btn-primary{background:var(--gold-bright);color:var(--ink);justify-self:start;margin-top:4px;box-shadow:none}
+.proof-side .btn-primary:hover{background:#fff}
+.proof-note{margin-top:18px;font-size:14px;color:var(--muted);max-width:72ch}
+
+/* four-step process */
+.process.four{grid-template-columns:repeat(4,1fr)}
+@media (max-width:1100px){.process.four{grid-template-columns:1fr 1fr}.process.four .stage:nth-child(2){border-right:0}.process.four .stage:nth-child(-n+2){border-bottom:1px solid var(--line)}}
+@media (max-width:860px){.process.four{grid-template-columns:1fr}}
+.process.four .stage{padding:28px 26px}
+.process.four .when{white-space:nowrap}

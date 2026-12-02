@@ -20,7 +20,7 @@ FAQ = [
     ("Hvad sker der i det gratis opkald på 30 minutter?",
      "I viser os én arbejdsgang, der tager tid fra jeres team. Vi stiller nogle spørgsmål om mængder, systemer og data og siger ærligt, om AI kan hjælpe, hvordan et pilotprojekt ville se ud, og hvad det ville kræve. Ingen slides og ingen forpligtelser."),
     ("Hvad koster et pilotprojekt?",
-     "Et pilotprojekt har en fast pris, der aftales på forhånd, og er afgrænset til én arbejdsgang og to til tre ugers arbejde. Vi giver jer prisen efter det gratis opkald, når vi kender problemets størrelse, og I beslutter, om I vil gå videre."),
+     "Et pilotprojekt har en fast pris, der aftales på forhånd, og omfatter én arbejdsgang over fire uger. Halvdelen betales ved start, og resten kun, hvis vi når de mål, vi har aftalt med jer. Inden da ser I et gratis resultat på tre af jeres egne tidligere sager, så I ved, hvad I køber. Vi giver jer prisen efter det første opkald, når vi kender problemets størrelse."),
     ("Hvad sker der med vores data?",
      "Vi underskriver en databehandleraftale, før vi rører noget, holder behandlingen inden for EU, hvor det er muligt, sletter arbejdskopier, når projektet slutter, og bruger aldrig jeres data til at træne modeller for andre kunder."),
     ("Kan vi ikke bare bruge ChatGPT eller Copilot?",
@@ -29,27 +29,26 @@ FAQ = [
      "Nej. Store virksomheder kører AI-transformationer over flere år; det behøver I ikke. Vi tilrettelægger én arbejdsgang ad gangen: Vi ser på, hvordan arbejdet reelt foregår, aftaler med jeres team, hvilke trin en AI-agent tager, og hvor et menneske beslutter, og måler resultatet, før vi går videre. Nogle gange er den største gevinst et trin, som ingen har brug for længere."),
     ("Hvad er et Process X-ray helt præcist?",
      "En analyse på to uger til fast pris af den aktivitetslog, et af jeres forretningssystemer allerede gemmer. Vi kalder det et X-ray, fordi det viser, hvad der sker inde i en proces, uden at ændre noget. I får et kort over, hvordan sagerne reelt flyder, hvor tiden går tabt, hvem der er overbelastet, og hvilke forbedringer der bedst kan betale sig først. Vi skal kun bruge ét udtræk med fire kolonner: sags-ID, trin, tidsstempel og person eller team. Vi har aldrig brug for adgang til jeres systemer."),
-    ("Erstatter det vores styresystem?",
-     "Nej. I industrielle processer sidder AI'en oven på jeres eksisterende PID- og SCADA-styring og foreslår eller sætter bedre setpunkter inden for grænser, I selv fastsætter. Den testes først i simulering på jeres historiske data, og jeres operatører kan altid overstyre den."),
+    ("Hvem ejer det, I bygger?",
+     "Det gør I. Jeres data, jeres resultater og alt, hvad vi sætter op til jer (regler, instruktioner og konfiguration), tilhører jer. Vores generelle værktøjskasse til at læse dokumenter og måle nøjagtighed forbliver vores, og I kan bruge den, så længe I bruger løsningen. Der er ingen binding."),
     ("I er en ung virksomhed. Hvorfor skal vi stole på jer?",
-     "Godt spørgsmål. Derfor starter vi med et lille pilotprojekt til fast pris og viser målte resultater, før I forpligter jer til mere. I arbejder direkte med de to ingeniører, der bygger jeres system, alt er dækket af en skriftlig aftale, og I kan tjekke vores registrering på virk.dk."),
+     "Godt spørgsmål. Vi er tidligt i gang, og derfor beviser vi det gratis på jeres egne dokumenter, før I betaler noget, og derfor afhænger halvdelen af pilotprisen af, at vi når de mål, vi aftaler. I arbejder direkte med de to ingeniører, der bygger jeres system, alt er dækket af en skriftlig aftale, og I kan tjekke vores registrering på virk.dk."),
 ]
 
-TITLE = "GoldenDane · AI, der tager det gentagne papirarbejde fra jeres team"
-DESC = ("GoldenDane ApS er en københavnsk virksomhed inden for anvendt AI. Vi automatiserer ordreindtastning, "
-        "kundemails og dokumentgennemgang i de systemer, I allerede bruger, og dokumenterer nøjagtigheden på jeres "
-        "egne data, før jeres team stoler på den. Pilotprojekter til fast pris og databehandleraftale før data.")
-OG_DESC = ("Ordrer, kundemails og dokumenter håndteret af AI, der arbejder i jeres systemer og testes på jeres data først. "
-           "Pilotprojekter til fast pris fra en registreret dansk virksomhed.")
+TITLE = "GoldenDane · Redesign af arbejdsgange og AI-agenter til driftsteams"
+DESC = ("Københavnske ingeniører inden for anvendt AI. Vi tilrettelægger én arbejdsgang ad gangen, så jeres "
+        "medarbejdere og AI-agenter løser den sammen, og beviser det på jeres egne data først.")
+OG_DESC = ("Ordrer, udbud, specifikationer og kundemails: Vi tilrettelægger arbejdet, så AI-agenter tager første gennemgang, "
+           "og jeres medarbejdere godkender hvert resultat. Bevist på jeres egne data først.")
 
 org = {"@context": "https://schema.org", "@type": "ProfessionalService", "name": "GoldenDane", "legalName": "GoldenDane ApS",
        "url": "https://goldenda.com/da/", "logo": "https://goldenda.com/assets/brand/goldendane-mark.png",
        "image": "https://goldenda.com/og-image.png", "email": "hello@goldenda.com", "telephone": "+45 50 39 84 24",
        "taxID": "46351789", "inLanguage": "da",
-       "address": {"@type": "PostalAddress", "streetAddress": "Stengårds Allé 78", "postalCode": "2800", "addressLocality": "Kongens Lyngby", "addressCountry": "DK"}, "areaServed": "DK",
+       "address": {"@type": "PostalAddress", "streetAddress": "Stengårds Allé 78", "postalCode": "2800", "addressLocality": "Kongens Lyngby", "addressCountry": "DK"}, "areaServed": ["Denmark", "Sweden", "United Kingdom"],
        "founder": [{"@type": "Person", "name": "Soheil Ghoreishi", "jobTitle": "Medstifter og CEO"},
                    {"@type": "Person", "name": "Vadim Ionas", "jobTitle": "Medstifter og CTO"}],
-       "description": "Anvendt AI til driftsteams: automatisering af ordreindtastning, kundemails og dokumentgennemgang, Process X-rays og procesoptimering."}
+       "description": "Anvendt AI til driftsteams: Vi tilrettelægger én arbejdsgang ad gangen, så mennesker og AI-agenter løser den sammen, inden for ordremodtagelse, udbud og specifikationer, kundemails og Process X-rays."}
 faq = {"@context": "https://schema.org", "@type": "FAQPage",
        "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in FAQ]}
 
@@ -108,10 +107,10 @@ R = [
     ('aria-label="Open menu"', 'aria-label="Åbn menu"', 1),
 
     # hero
-    ('<div class="eyebrow">Applied AI for operations teams · Copenhagen</div>', '<div class="eyebrow">Anvendt AI til driftsteams · København</div>', 1),
+    ('<div class="eyebrow">Workflow redesign and AI agents · Copenhagen</div>', '<div class="eyebrow">Redesign af arbejdsgange og AI-agenter · København</div>', 1),
     ('We automate the admin your team still does <em>by hand.</em>', 'Vi automatiserer det papirarbejde, jeres team stadig laver <em>i hånden.</em>', 1),
-    ('Orders typed into the ERP. The same customer emails, every day. Contracts read line by line. GoldenDane builds AI that does the first pass inside the systems you already use, and proves its accuracy on your own data before anyone relies on it.',
-     'Ordrer, der tastes ind i ERP-systemet. De samme kundemails hver dag. Kontrakter, der læses linje for linje. GoldenDane bygger AI, der tager første gennemgang inde i de systemer, I allerede bruger, og dokumenterer nøjagtigheden på jeres egne data, før nogen stoler på den.', 1),
+    ('Orders typed into the ERP. Tenders read line by line. The same customer emails, every day. We redesign that work so AI agents take the first pass and your people approve every result, proven on your own data first.',
+     'Ordrer, der tastes ind i ERP-systemet. Udbud, der læses linje for linje. De samme kundemails hver dag. Vi tilrettelægger arbejdet, så AI-agenter tager første gennemgang, og jeres medarbejdere godkender hvert resultat, bevist på jeres egne data først.', 1),
     ('Book a free 30-min call <span class="arr"', 'Book et gratis opkald på 30 min. <span class="arr"', 1),
     ('<a class="btn btn-ghost" href="process-xray.html">See a sample report</a>', '<a class="btn btn-ghost" href="../process-xray.html" hreflang="en">Se en eksempelrapport</a>', 1),
     ('You talk directly to <b>Soheil and Vadim</b>, the two DTU engineers who scope, build and support your system.',
@@ -172,56 +171,61 @@ R = [
     ('Verify on virk.dk&nbsp;↗', 'Tjek os på virk.dk&nbsp;↗', 1),
     ('<h3>GDPR before anything else</h3>\n      <p>Data processing agreement signed before we see any data. EU processing where possible.</p>',
      '<h3>GDPR før alt andet</h3>\n      <p>Databehandleraftale underskrevet, før vi ser data. Behandling i EU, hvor det er muligt.</p>', 1),
-    ('<h3>Fixed price, no lock-in</h3>\n      <p>Pilots are priced up front. You decide what happens after you\'ve seen the results.</p>',
-     '<h3>Fast pris, ingen binding</h3>\n      <p>Pilotprojekter prissættes på forhånd. I beslutter, hvad der skal ske, når I har set resultaterne.</p>', 1),
+    ('<h3>Fixed price, no lock-in</h3>\n      <p>Pilots are priced up front, and half is paid only if the agreed targets are met. What we build for you is yours.</p>',
+     '<h3>Fast pris, ingen binding</h3>\n      <p>Pilotprojekter prissættes på forhånd, og halvdelen betales kun, hvis de aftalte mål nås. Det, vi bygger til jer, er jeres.</p>', 1),
     ('<h3>Measured, not promised</h3>\n      <p>We report accuracy on your own data before go-live, and keep measuring after.</p>',
      '<h3>Målt, ikke lovet</h3>\n      <p>Vi rapporterer nøjagtigheden på jeres egne data, før løsningen går i drift, og bliver ved med at måle bagefter.</p>', 1),
 
     # services
-    ('<div class="eyebrow">What we do</div>\n      <h2>We take the repetitive work. Your team keeps the final say.</h2>\n      <p class="lede">These are the three kinds of work we automate most. Each runs inside the systems you already use, flags anything it isn\'t sure about, and links every answer to where it came from.</p>',
-     '<div class="eyebrow">Det gør vi</div>\n      <h2>Vi tager det gentagne arbejde. Jeres team har stadig det sidste ord.</h2>\n      <p class="lede">Det er de tre typer arbejde, vi oftest automatiserer. Hver løsning kører i de systemer, I allerede bruger, markerer alt, den er i tvivl om, og viser, hvor hvert svar kommer fra.</p>', 1),
+    ('<div class="eyebrow">Workflows we redesign</div>\n      <h2>Agents take the first pass. Your team keeps the final say.</h2>\n      <p class="lede">These are the workflows we redesign most often. In each one, the agents work inside the systems you already use, flag anything they aren\'t sure about, and link every answer to where it came from.</p>',
+     '<div class="eyebrow">Arbejdsgange, vi tilrettelægger</div>\n      <h2>Agenterne tager første gennemgang. Jeres team har stadig det sidste ord.</h2>\n      <p class="lede">Det er de arbejdsgange, vi oftest tilrettelægger på ny. I hver af dem arbejder agenterne i de systemer, I allerede bruger, markerer alt, de er i tvivl om, og viser, hvor hvert svar kommer fra.</p>', 1),
+    ('<p class="for"><b>For</b> distributors, wholesalers, manufacturers and finance teams.</p>', '<p class="for"><b>Til</b> grossister, distributører, producenter og økonomiafdelinger.</p>', 1),
+    ('<p class="for"><b>For</b> customer service at distributors and manufacturers, and property owners.</p>', '<p class="for"><b>Til</b> kundeservice hos distributører og producenter samt ejendomsejere.</p>', 1),
+    ('03 · Tenders and specs</div>\n        <h3>Hundreds of pages, checked in minutes.</h3>',
+     '03 · Udbud og specifikationer</div>\n        <h3>Hundredvis af sider, tjekket på minutter.</h3>', 1),
+    ('<li><span>Tenders, specifications, RFQs, contracts and change orders.</span></li>\n          <li><span>Requirements, quantities and deviations, each linked to the exact page.</span></li>\n          <li><span>A draft answer, bid or quote for your expert to check and approve.</span></li>',
+     '<li><span>Udbud, specifikationer, forespørgsler, kontrakter og ændringsordrer.</span></li>\n          <li><span>Krav, mængder og afvigelser, hver med henvisning til den præcise side.</span></li>\n          <li><span>Et udkast til svar, bud eller tilbud, som jeres fagperson tjekker og godkender.</span></li>', 1),
+    ('<p class="for"><b>For</b> manufacturers that quote, construction, engineering and facility services.</p>', '<p class="for"><b>Til</b> producenter, der giver tilbud, byggeri, rådgivende ingeniører og facility services.</p>', 1),
+
+    # proof
+    ('<div class="eyebrow">Our own test · public documents</div>\n      <h2>We ran our tender agent on a real 62-page tender.</h2>',
+     '<div class="eyebrow">Vores egen test · offentlige dokumenter</div>\n      <h2>Vi kørte vores udbudsagent på et rigtigt udbud på 62 sider.</h2>', 1),
+    ("Before we ask for your documents, we test on public ones. We gave our agent a published 2019 lighting tender from Elzach, Germany. It read the tender, matched each position to manufacturers' public data sheets and drafted the bid entries.",
+     'Før vi beder om jeres dokumenter, tester vi på offentlige. Vi gav vores agent et offentliggjort belysningsudbud fra 2019 fra Elzach i Tyskland. Den læste udbuddet, matchede hver position med producenternes offentlige datablade og skrev udkast til tilbudsposterne.', 1),
+    ('<dd>pages read, in German</dd>', '<dd>sider læst, på tysk</dd>', 1),
+    ('<dd>light-fitting positions found, <b>240 units</b> in total</dd>', '<dd>armaturpositioner fundet, <b>240 armaturer</b> i alt</dd>', 1),
+    ('<dd>contingency items found alongside them</dd>', '<dd>optionsposter fundet ved siden af</dd>', 1),
+    ('<h3>Try it on your own documents</h3>\n        <p>Send us three past tenders, specifications or RFQs, with the answers you sent. Under an NDA, we show you side by side what our agent would have drafted. It\'s free.</p>',
+     '<h3>Prøv det på jeres egne dokumenter</h3>\n        <p>Send os tre tidligere udbud, specifikationer eller forespørgsler sammen med de svar, I sendte. Under en fortrolighedsaftale viser vi jer side om side, hvad vores agent ville have skrevet. Det er gratis.</p>', 1),
+    ('Ask for a free proof <span class="arr"', 'Bed om en gratis test <span class="arr"', 1),
+    ('Our own test on public data, not a client project. In live use, your estimator checks and approves every line before anything is sent.',
+     'Vores egen test på offentlige data, ikke et kundeprojekt. I drift tjekker og godkender jeres kalkulatør hver linje, før noget bliver sendt.', 1),
     ('01 · Orders and invoices</div>\n        <h3>From inbox to ERP, without retyping.</h3>',
      '01 · Ordrer og fakturaer</div>\n        <h3>Fra indbakke til ERP, uden at taste igen.</h3>', 1),
     ('<li><span>Reads orders, quotes and invoices from email and PDF.</span></li>\n          <li><span>Matches customers, items and prices against your own master data.</span></li>\n          <li><span>Posts clean orders to your ERP and sends the exceptions to a person.</span></li>',
      '<li><span>Læser ordrer, tilbud og fakturaer fra mail og PDF.</span></li>\n          <li><span>Matcher kunder, varer og priser med jeres egne stamdata.</span></li>\n          <li><span>Lægger rene ordrer i jeres ERP og sender undtagelserne til en person.</span></li>', 1),
-    ('<p class="for"><b>For</b> order desks, wholesalers, brands and finance teams.</p>', '<p class="for"><b>Til</b> ordrekontorer, grossister, brands og økonomiafdelinger.</p>', 1),
     ('02 · Customer emails</div>\n        <h3>Replies drafted from your own policies.</h3>',
      '02 · Kundemails</div>\n        <h3>Svarudkast ud fra jeres egne regler.</h3>', 1),
     ('<li><span>Sorts incoming email by topic and urgency.</span></li>\n          <li><span>Drafts answers using your order data, policies and tone of voice.</span></li>\n          <li><span>Nothing is sent until someone on your team approves it.</span></li>',
      '<li><span>Sorterer indgående mails efter emne og hast.</span></li>\n          <li><span>Skriver svarudkast ud fra jeres ordredata, regler og tone.</span></li>\n          <li><span>Intet bliver sendt, før en fra jeres team har godkendt det.</span></li>', 1),
-    ('<p class="for"><b>For</b> customer service, webshops, travel, utilities and property managers.</p>', '<p class="for"><b>Til</b> kundeservice, webshops, rejsebranchen, forsyning og ejendomsadministration.</p>', 1),
-    ('03 · Documents and contracts</div>\n        <h3>Hundreds of pages, checked in minutes.</h3>',
-     '03 · Dokumenter og kontrakter</div>\n        <h3>Hundredvis af sider, tjekket på minutter.</h3>', 1),
-    ('<li><span>Contracts, tenders, policies, specifications and compliance files.</span></li>\n          <li><span>Key terms, requirements and deviations, each linked to the exact clause or page.</span></li>\n          <li><span>Conflicts and gaps flagged for your expert to decide.</span></li>',
-     '<li><span>Kontrakter, udbud, politikker, specifikationer og compliance-dokumenter.</span></li>\n          <li><span>Nøglevilkår, krav og afvigelser, hver med henvisning til den præcise klausul eller side.</span></li>\n          <li><span>Konflikter og huller markeres, så jeres fagfolk kan beslutte.</span></li>', 1),
-    ('<p class="for"><b>For</b> law firms, brokers, accountants, engineering and construction.</p>', '<p class="for"><b>Til</b> advokatfirmaer, forsikringsmæglere, revisorer, rådgivende ingeniører og byggeri.</p>', 1),
     ('<div class="eyebrow">Not sure where to start?</div>\n        <h3>Begin with a two-week Process X-ray.</h3>\n        <p>We analyse one export from your ERP, ticketing or case system and show you where work really waits, loops and piles up. No system access, fixed price.</p>\n        <p><a class="link" href="#xray">How the X-ray works →</a></p>',
      '<div class="eyebrow">I tvivl om, hvor I skal starte?</div>\n        <h3>Start med et Process X-ray på to uger.</h3>\n        <p>Vi analyserer ét udtræk fra jeres ERP-, ticket- eller sagssystem og viser, hvor arbejdet faktisk venter, går i ring og hober sig op. Ingen systemadgang, fast pris.</p>\n        <p><a class="link" href="#xray">Sådan virker et X-ray →</a></p>', 1),
-    ('<div class="eyebrow">Also: industrial processes</div>\n          <h3>AI on top of your control system, not instead of it.</h3>\n          <p>Setpoint optimisation, soft sensors and early warnings for district heating, water, and process manufacturing. Tested in simulation on your history first.</p>',
-     '<div class="eyebrow">Også: industrielle processer</div>\n          <h3>AI oven på jeres styresystem, ikke i stedet for det.</h3>\n          <p>Setpunktsoptimering, softsensorer og tidlige advarsler til fjernvarme, vand og procesindustri. Testet i simulering på jeres historiske data først.</p>', 1),
-    ('aria-label="Illustration: a fixed setpoint stays high all day, while an AI-optimised setpoint follows demand and runs lower most of the time."',
-     'aria-label="Illustration: et fast setpunkt ligger højt hele dagen, mens et AI-optimeret setpunkt følger behovet og ligger lavere det meste af tiden."', 1),
-    ('— fixed setpoint · <span style="color:var(--gold-ink)">— AI-optimised</span>', '— fast setpunkt · <span style="color:var(--gold-ink)">— AI-optimeret</span>', 1),
 
     # who we help
-    ('<div class="eyebrow">Who we help</div>\n      <h2>If your team retypes, copies or answers the same thing every week, we can probably help.</h2>\n      <p class="lede">You don\'t need to be technical, and you don\'t need new software. These are the teams we build for.</p>',
-     '<div class="eyebrow">Hvem vi hjælper</div>\n      <h2>Hvis jeres team taster, kopierer eller besvarer det samme hver uge, kan vi sandsynligvis hjælpe.</h2>\n      <p class="lede">I behøver ikke være tekniske, og I behøver ikke nyt software. Det er de teams, vi bygger til.</p>', 1),
-    ('<h3>Order desks · wholesale and brands</h3><p>Orders and invoices entered automatically. Your team checks the exceptions.</p>',
-     '<h3>Ordrekontorer · grossister og brands</h3><p>Ordrer og fakturaer indtastes automatisk. Jeres team tjekker undtagelserne.</p>', 1),
-    ('<h3>Customer service</h3><p>"Where\'s my order" and returns answered in draft from your own data.</p>',
-     '<h3>Kundeservice</h3><p>“Hvor er min ordre?” og returneringer besvaret i udkast ud fra jeres egne data.</p>', 1),
-    ('<h3>Law firms and legal teams</h3><p>Key terms and deviations, each linked to the exact clause.</p>',
-     '<h3>Advokatfirmaer og juridiske afdelinger</h3><p>Nøglevilkår og afvigelser, hver med henvisning til den præcise klausul.</p>', 1),
-    ('<h3>Insurance and pension brokers</h3><p>Quotes and policy wordings compared side by side, with sources.</p>',
-     '<h3>Forsikrings- og pensionsmæglere</h3><p>Tilbud og forsikringsbetingelser sammenlignet side om side, med kilder.</p>', 1),
-    ('<h3>Property managers and estate agents</h3><p>Tenant emails, leases and move-out paperwork sorted and drafted.</p>',
-     '<h3>Ejendomsadministratorer og ejendomsmæglere</h3><p>Lejermails, lejekontrakter og fraflytningspapirer sorteret og skrevet i udkast.</p>', 1),
-    ('<h3>Accounting and finance teams</h3><p>Receipts and invoices extracted and checked, reminders drafted.</p>',
-     '<h3>Regnskab og økonomi</h3><p>Bilag og fakturaer aflæst og tjekket, rykkere skrevet i udkast.</p>', 1),
-    ('<h3>Engineering and construction</h3><p>Requirements lists and conflict checks from tenders in minutes.</p>',
-     '<h3>Rådgivende ingeniører og byggeri</h3><p>Kravlister og konflikttjek fra udbud på minutter.</p>', 1),
-    ('<h3>Case handling · insurers, municipalities, unemployment funds</h3><p>A Process X-ray shows where cases wait. Then we fix it.</p>',
-     '<h3>Sagsbehandling · forsikring, kommuner, a-kasser</h3><p>Et Process X-ray viser, hvor sagerne venter. Så løser vi det.</p>', 1),
+    ('<div class="eyebrow">Who we help</div>\n      <h2>For companies whose experts spend their days in documents.</h2>\n      <p class="lede">You don\'t need to be technical, and you don\'t need new software. These are the teams we work with most.</p>',
+     '<div class="eyebrow">Hvem vi hjælper</div>\n      <h2>Til virksomheder, hvis fagfolk bruger dagen på dokumenter.</h2>\n      <p class="lede">I behøver ikke være tekniske, og I behøver ikke nyt software. Det er de teams, vi oftest arbejder med.</p>', 1),
+    ('<h3>Manufacturers that quote</h3><p>Specifications and RFQs matched to your catalogue, and a draft quote for your engineer to approve.</p>',
+     '<h3>Producenter, der giver tilbud</h3><p>Specifikationer og forespørgsler matchet med jeres katalog og et tilbudsudkast, som jeres ingeniør godkender.</p>', 1),
+    ('<h3>Distributors and wholesalers</h3><p>Orders from email and PDF entered in the ERP. Products matched, exceptions sent to a person.</p>',
+     '<h3>Grossister og distributører</h3><p>Ordrer fra mail og PDF lagt ind i ERP-systemet. Varer matchet, undtagelser sendt til en person.</p>', 1),
+    ('<h3>Construction, installation and engineering</h3><p>Tenders turned into requirement lists and a pricing basis. Change orders tracked to their source.</p>',
+     '<h3>Byggeri, installation og ingeniørarbejde</h3><p>Udbud omsat til kravlister og prisgrundlag. Ændringsordrer sporet tilbage til kilden.</p>', 1),
+    ('<h3>Engineering and IT consultancies</h3><p>Bids drafted from your own references and CVs, with the right people matched to each tender.</p>',
+     '<h3>Rådgivende ingeniør- og IT-virksomheder</h3><p>Tilbud skrevet ud fra jeres egne referencer og CV\'er, med de rette folk matchet til hvert udbud.</p>', 1),
+    ('<h3>Property owners and facility services</h3><p>Tenant requests sorted and answered in draft. Service contracts turned into a plan for each site.</p>',
+     '<h3>Ejendomsejere og facility services</h3><p>Lejerhenvendelser sorteret og besvaret i udkast. Servicekontrakter omsat til en plan for hver lokation.</p>', 1),
+    ('<h3>Groups built through acquisitions</h3><p>Many companies doing the same admin in different systems. One redesigned workflow they can all use.</p>',
+     '<h3>Koncerner bygget gennem opkøb</h3><p>Mange virksomheder, der laver det samme papirarbejde i forskellige systemer. Én ny arbejdsgang, de alle kan bruge.</p>', 1),
     ('Don\'t see your team? <a class="link" href="#contact">Tell us which task eats your week</a> and we\'ll say honestly whether we can help.',
      'Kan I ikke se jeres team? <a class="link" href="#contact">Fortæl os, hvilken opgave der æder jeres uge</a>, så siger vi ærligt, om vi kan hjælpe.', 1),
 
@@ -278,15 +282,18 @@ R = [
     ('data-topic="Process X-ray">Ask about an X-ray of your process</a>', 'data-topic="Process X-ray">Spørg om et X-ray af jeres proces</a>', 1),
 
     # how we work
-    ('<div class="eyebrow">How we work</div>\n      <h2>Prove it small. Then build it properly.</h2>\n      <p class="lede">You never pay for a big project on faith. Every engagement starts with one workflow and a number we can measure.</p>',
-     '<div class="eyebrow">Sådan arbejder vi</div>\n      <h2>Bevis det i det små. Byg det så ordentligt.</h2>\n      <p class="lede">I betaler aldrig for et stort projekt i blinde. Hvert forløb starter med én arbejdsgang og et tal, vi kan måle.</p>', 1),
+    ('<div class="eyebrow">How we work</div>\n      <h2>Prove it small. Then build it properly.</h2>\n      <p class="lede">You never pay for a big project on faith. Every engagement starts with one workflow and a number we can measure, and each step earns the next.</p>',
+     '<div class="eyebrow">Sådan arbejder vi</div>\n      <h2>Bevis det i det små. Byg det så ordentligt.</h2>\n      <p class="lede">I betaler aldrig for et stort projekt i blinde. Hvert forløb starter med én arbejdsgang og et tal, vi kan måle, og hvert trin skal gøre sig fortjent til det næste.</p>', 1),
     ('<span class="when">30 min · free</span></div>\n        <h3>Discover</h3>\n        <p>You show us the workflow that eats your team\'s week. We ask how often it happens, who does it and which systems hold the data.</p>\n        <div class="out">You get an honest view of whether AI can help, and roughly how much.</div>',
      '<span class="when">30 min · gratis</span></div>\n        <h3>Afdæk</h3>\n        <p>I viser os den arbejdsgang, der æder jeres teams uge. Vi spørger, hvor ofte den forekommer, hvem der udfører den, og hvilke systemer der har dataene.</p>\n        <div class="out">I får en ærlig vurdering af, om AI kan hjælpe, og cirka hvor meget.</div>', 1),
-    ('<span class="when">2–3 weeks · fixed price</span></div>\n        <h3>Prove</h3>\n        <p>We build a working prototype on your real documents or process data and measure its accuracy against your team\'s own results.</p>\n        <div class="out">You get a working prototype, an accuracy report and the time saved.</div>',
-     '<span class="when">2–3 uger · fast pris</span></div>\n        <h3>Bevis</h3>\n        <p>Vi bygger en fungerende prototype på jeres rigtige dokumenter eller procesdata og måler nøjagtigheden op mod jeres teams egne resultater.</p>\n        <div class="out">I får en fungerende prototype, en nøjagtighedsrapport og den sparede tid.</div>', 1),
-    ('<span class="when">When the numbers hold up</span></div>\n        <h3>Deploy</h3>\n        <p>We connect it to your systems, add access control, monitoring and approval steps, and train your team.</p>\n        <div class="out">You get a system in daily use, with support and ongoing improvement.</div>',
-     '<span class="when">Når tallene holder</span></div>\n        <h3>Implementér</h3>\n        <p>Vi kobler løsningen på jeres systemer, tilføjer adgangsstyring, overvågning og godkendelsestrin og træner jeres team.</p>\n        <div class="out">I får et system i daglig brug, med support og løbende forbedringer.</div>', 1),
-    ('From the first call to measured results: about a month.', 'Fra første opkald til målte resultater: cirka en måned.', 1),
+
+    ('<span class="when">1–2 weeks · free</span></div>\n        <h3>Free proof</h3>\n        <p>Under an NDA, you send three past cases, for example a specification and the quote you sent. We return what our agent would have drafted, side by side with yours.</p>\n        <div class="out">You see the quality on your own documents before you spend anything.</div>',
+     '<span class="when">1–2 uger · gratis</span></div>\n        <h3>Gratis test</h3>\n        <p>Under en fortrolighedsaftale sender I tre tidligere sager, for eksempel en specifikation og det tilbud, I sendte. Vi sender det udkast, vores agent ville have lavet, tilbage side om side med jeres.</p>\n        <div class="out">I ser kvaliteten på jeres egne dokumenter, før I bruger en krone.</div>', 1),
+    ('<span class="when">4 weeks · fixed price</span></div>\n        <h3>Pilot</h3>\n        <p>We test on 25–30 of your past cases, then two or three of your people use it on live work, measured against targets we agree up front.</p>\n        <div class="out">Half the price is paid at the start, and half only if the targets are met.</div>',
+     '<span class="when">4 uger · fast pris</span></div>\n        <h3>Pilotprojekt</h3>\n        <p>Vi tester på 25–30 af jeres tidligere sager, og derefter bruger to eller tre af jeres medarbejdere løsningen i det daglige arbejde, målt mod mål, vi aftaler på forhånd.</p>\n        <div class="out">Halvdelen af prisen betales ved start, og resten kun, hvis målene nås.</div>', 1),
+    ('<span class="when">After the pilot</span></div>\n        <h3>Roll out</h3>\n        <p>We build it into your systems with access control, monitoring and approval steps, train your team and extend it site by site.</p>\n        <div class="out">You get a system in daily use, with support and ongoing improvement.</div>',
+     '<span class="when">Efter pilotprojektet</span></div>\n        <h3>Udrul</h3>\n        <p>Vi bygger løsningen ind i jeres systemer med adgangsstyring, overvågning og godkendelsestrin, træner jeres team og udvider den lokation for lokation.</p>\n        <div class="out">I får et system i daglig brug, med support og løbende forbedringer.</div>', 1),
+    ('From the first call to a result on your own documents: weeks, not months.', 'Fra første opkald til et resultat på jeres egne dokumenter: uger, ikke måneder.', 1),
 
     # why not chatgpt
     ('<div class="eyebrow">Why not just use ChatGPT?</div>\n      <h2>A chat window helps one person. We build a system your whole team can rely on.</h2>\n      <p class="lede">ChatGPT and Copilot are great for one-off tasks, and we use the same kind of models. The difference is everything around the model: where it runs, how it\'s tested, and who is responsible for it.</p>',
@@ -352,14 +359,15 @@ R = [
      '<li><b>Fordel opgaverne på ny.</b> Hvilke trin en agent tager, hvor et menneske beslutter, og hvilke trin ingen har brug for længere.</li>', 1),
     ('<li><b>Build the agents and measure them</b> against the old way, on your own data, before anyone relies on them.</li>',
      '<li><b>Byg agenterne og mål dem</b> mod den gamle måde på jeres egne data, før nogen stoler på dem.</li>', 1),
-    ("Why it matters: in McKinsey's 2026 State of AI survey, nearly three in four of the companies getting the most value from AI had substantially redesigned their workflows, against about one in four of everyone else. <a class=\"link\" href=\"https://www.mckinsey.com/capabilities/people-and-organization/our-insights/ai-is-changing-work-now-it-has-to-change-the-organization\" rel=\"noopener\">Source</a>",
-     'Derfor betyder det noget: I McKinseys State of AI-undersøgelse fra 2026 havde næsten tre ud af fire af de virksomheder, der får mest ud af AI, gennemgribende redesignet deres arbejdsgange, mod omkring én ud af fire blandt alle andre. <a class="link" href="https://www.mckinsey.com/capabilities/people-and-organization/our-insights/ai-is-changing-work-now-it-has-to-change-the-organization" rel="noopener" hreflang="en">Kilde (engelsk)</a>', 1),
+
+    ('Why it matters: nearly three in four of the companies getting the most value from AI had redesigned their workflows, against about one in four of everyone else. Source: <a class="link" href="https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai" rel="noopener">McKinsey, The state of AI in 2026</a>',
+     'Derfor betyder det noget: Næsten tre ud af fire af de virksomheder, der får mest ud af AI, havde redesignet deres arbejdsgange, mod omkring én ud af fire blandt alle andre. Kilde: <a class="link" href="https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai" rel="noopener" hreflang="en">McKinsey, The state of AI in 2026 (på engelsk)</a>', 1),
 
     # contact
     ('<div class="eyebrow">Let\'s talk</div>\n      <h2>Which workflow eats your team\'s week?</h2>\n      <p class="lede">Tell us in two or three sentences. Here\'s what happens next:</p>',
      '<div class="eyebrow">Lad os tale sammen</div>\n      <h2>Hvilken arbejdsgang æder jeres teams uge?</h2>\n      <p class="lede">Fortæl os det med to-tre sætninger. Det sker der bagefter:</p>', 1),
-    ('<li><span>We reply within one working day and suggest a time.</span></li>\n        <li><span>A free 30-minute call with both founders, on video or by phone.</span></li>\n        <li><span>If it\'s a fit, a written fixed-price pilot proposal. If not, we tell you.</span></li>',
-     '<li><span>Vi svarer inden for én arbejdsdag og foreslår et tidspunkt.</span></li>\n        <li><span>Et gratis opkald på 30 minutter med begge stiftere, på video eller telefon.</span></li>\n        <li><span>Hvis det passer, får I et skriftligt tilbud på et pilotprojekt til fast pris. Hvis ikke, siger vi det.</span></li>', 1),
+    ('<li><span>We reply within one working day and suggest a time.</span></li>\n        <li><span>A free 30-minute call with both founders, on video or by phone.</span></li>\n        <li><span>If it\'s a fit, a free proof on three of your past cases, then a fixed-price pilot proposal. If not, we tell you.</span></li>',
+     '<li><span>Vi svarer inden for én arbejdsdag og foreslår et tidspunkt.</span></li>\n        <li><span>Et gratis opkald på 30 minutter med begge stiftere, på video eller telefon.</span></li>\n        <li><span>Hvis det passer, en gratis test på tre af jeres tidligere sager og derefter et tilbud på et pilotprojekt til fast pris. Hvis ikke, siger vi det.</span></li>', 1),
     ('mailto:hello@goldenda.com?subject=Workflow%20review', 'mailto:hello@goldenda.com?subject=Gennemgang%20af%20arbejdsgang', 1),
     ('id="copyEmail">Copy address</button>', 'id="copyEmail">Kopiér adresse</button>', 1),
     ('Prefer the phone? Call Soheil on', 'Foretrækker I telefonen? Ring til Soheil på', 1),
@@ -378,8 +386,8 @@ R = [
      '<b>Stiftende kunder</b>\n        <p>Vi tager tre stiftende kunder ind: en reduceret pris på et X-ray eller pilotprojekt mod ærlig feedback og direkte adgang til begge stiftere hele vejen.</p>', 1),
 
     # footer
-    ('Applied AI for operations teams. We automate orders, customer emails and document work, and show you where your processes lose time.',
-     'Anvendt AI til driftsteams. Vi automatiserer ordrer, kundemails og dokumentarbejde og viser jer, hvor jeres processer taber tid.', 1),
+    ('Applied AI for operations teams. We redesign one workflow at a time so your people and AI agents do it together, and prove it on your own data first.',
+     'Anvendt AI til driftsteams. Vi tilrettelægger én arbejdsgang ad gangen, så jeres medarbejdere og AI-agenter løser den sammen, og beviser det på jeres egne data først.', 1),
     ('<h4>Company</h4>', '<h4>Virksomhed</h4>', 1),
     ('<li>Stengårds Allé 78<br>2800 Kongens Lyngby, Denmark</li>', '<li>Stengårds Allé 78<br>2800 Kongens Lyngby</li>', 1),
     ('<h4>Explore</h4>', '<h4>Mere</h4>', 1),
