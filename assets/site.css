@@ -463,7 +463,8 @@ footer{background:var(--night);color:var(--night-muted);border-top:1px solid var
 .mock-tab{padding:8px 9px;font-size:13px}
 @media (max-width:520px){.mock-tabs{display:grid;grid-template-columns:1fr 1fr}.mock-tab{text-align:center}}
 /* Demo: the step after approving */
-.approve.next-ex{background:var(--surface);color:var(--ink);box-shadow:inset 0 0 0 1px var(--line-2);animation:b-ready .35s var(--ease) both}
+.approve.next-ex,.panel.build .approve.next-ex{background:var(--surface);color:var(--ink);box-shadow:inset 0 0 0 1px var(--line-2);animation:next-in .3s var(--ease) both}
+@keyframes next-in{from{opacity:0;transform:translateY(3px)}to{opacity:1;transform:none}}
 .approve.next-ex::after{content:" →"}
 .approve.next-ex:hover{background:var(--paper)}
 .approve[hidden]{display:none}
