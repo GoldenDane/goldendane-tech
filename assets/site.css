@@ -1,10 +1,11 @@
 /* Structure follows a cold-called visitor's questions, in order:
    What is this? → Can I trust them? → What exactly do they do, for whom? → Show me → How does it work, what does it cost? → Who are they? → How do I talk to them? */
-:root{
+/* Light-only brand: stop browsers from auto-darkening (Chrome/Samsung force-dark) */
+:root{color-scheme:only light;
   --paper:#F6F7F5; --surface:#FFFFFF; --ink:#10181A; --ink-2:#3B4749; --muted:#66716F; --line:#DCE1DE; --line-2:#C9D0CC;
   --gold:#B48A2C; --gold-ink:#86651A; --gold-bright:#D4AE52; --gold-wash:#F3EBD6;
   --night:#10181A; --night-2:#18242A; --night-line:#2B3A3F; --night-text:#E8ECEA; --night-muted:#9AA8A6;
-  --ok:#2F7A52; --ok-wash:#E2F1E8; --warn:#8F5508; --warn-wash:#FBEEDC; --blue:#0A7FA8;
+  --ok:#276B47; --ok-wash:#E2F1E8; --warn:#8F5508; --warn-wash:#FBEEDC; --blue:#0A7FA8;
   --display:"Fraunces", Georgia, "Times New Roman", serif;
   --sans:"IBM Plex Sans", "Helvetica Neue", Arial, sans-serif;
   --mono:"IBM Plex Mono", ui-monospace, Menlo, Consolas, monospace;
@@ -17,6 +18,7 @@ html{scroll-behavior:smooth;scroll-padding-top:80px;-webkit-text-size-adjust:100
 body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
 img,svg{max-width:100%}
 a{color:inherit}
+a,button,summary{-webkit-tap-highlight-color:transparent}
 :focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:4px}
 .skip{position:absolute;left:12px;top:-60px;background:var(--ink);color:#fff;padding:10px 14px;border-radius:8px;z-index:100;text-decoration:none}
 .skip:focus{top:12px}
@@ -56,7 +58,7 @@ header.nav.scrolled{border-bottom-color:var(--line)}
 .nav-links a.active{color:var(--ink)}
 .nav-right{display:flex;align-items:center;gap:10px}
 .nav-cta{padding:10px 18px;font-size:15px}
-.lang{display:inline-flex;align-items:center;gap:8px;font-size:14.5px;font-weight:500;line-height:1;text-decoration:none;color:var(--ink);background:var(--surface);border:1px solid var(--line-2);border-radius:999px;padding:8px 13px 8px 9px;transition:border-color .2s}
+.lang{display:inline-flex;align-items:center;gap:8px;font-size:14.5px;font-weight:500;line-height:1;text-decoration:none;color:var(--ink);background:var(--surface);border:1px solid var(--line-2);border-radius:999px;padding:8px 13px 8px 9px;min-height:40px;transition:border-color .2s}
 .flag{width:21px;height:15px;border-radius:3px;flex:none;box-shadow:0 0 0 1px rgba(16,24,26,.14)}
 .lang-s{display:none}
 @media (max-width:560px){.lang-l{display:none}.lang-s{display:inline;font-family:var(--mono);font-size:12.5px;letter-spacing:.06em}}
@@ -155,8 +157,7 @@ header.nav.scrolled{border-bottom-color:var(--line)}
 /* services */
 .svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
 @media (max-width:980px){.svc-grid{grid-template-columns:1fr}}
-.svc{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:30px;display:grid;gap:16px;align-content:start;min-width:0;transition:border-color .25s,transform .25s var(--ease),box-shadow .25s}
-.svc:hover{border-color:var(--line-2);transform:translateY(-3px);box-shadow:0 22px 40px -28px rgba(16,24,26,.35)}
+.svc{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:30px;display:grid;gap:16px;align-content:start;min-width:0}
 .svc-k{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);display:flex;align-items:center;gap:10px}
 .svc-k i{width:34px;height:34px;border-radius:10px;background:var(--gold-wash);display:grid;place-items:center;color:var(--gold-ink)}
 .svc-k i svg{width:18px;height:18px}
@@ -322,7 +323,7 @@ header.nav.scrolled{border-bottom-color:var(--line)}
 .next li::before{content:counter(n);width:26px;height:26px;border-radius:50%;border:1px solid var(--gold-bright);color:var(--gold-bright);font-family:var(--mono);font-size:12.5px;display:grid;place-items:center}
 .email-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
 .email{font-family:var(--mono);font-size:17px;color:#fff;text-decoration:none;border-bottom:1px solid var(--gold-bright)}
-.copy{background:transparent;color:var(--night-muted);border:1px solid var(--night-line);border-radius:999px;padding:6px 12px;font:inherit;font-size:13.5px;cursor:pointer}
+.copy{background:transparent;color:var(--night-muted);border:1px solid var(--night-line);border-radius:999px;padding:6px 14px;min-height:40px;font:inherit;font-size:13.5px;cursor:pointer}
 .copy:hover{color:#fff;border-color:var(--night-muted)}
 .small{font-size:14px;color:var(--night-muted)}
 .phone-row{font-size:15.5px;color:var(--night-muted)}
@@ -334,7 +335,7 @@ header.nav.scrolled{border-bottom-color:var(--line)}
 .field input,.field textarea{width:100%;font:inherit;font-size:16px;color:#fff;background:var(--night);border:1px solid var(--night-line);border-radius:10px;padding:12px 14px;transition:border-color .2s}
 .field textarea{min-height:110px;resize:vertical}
 .field input:focus,.field textarea:focus{outline:none;border-color:var(--gold-bright)}
-.field input::placeholder,.field textarea::placeholder{color:#62706f}
+.field input::placeholder,.field textarea::placeholder{color:#7F8C8A}
 .two-f{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 @media (max-width:520px){.two-f{grid-template-columns:1fr}}
 .form .btn-primary{background:var(--gold-bright);color:var(--ink);box-shadow:none}
@@ -438,3 +439,14 @@ footer{background:var(--night);color:var(--night-muted);border-top:1px solid var
 @media (max-width:860px){.process.four{grid-template-columns:1fr}}
 .process.four .stage{padding:28px 26px}
 .process.four .when{white-space:nowrap}
+
+/* Hero mock: the agent "builds" its result step by step each time a tab shows.
+   Each line wipes in left to right (clip-path), status tags land just after their line,
+   and the approve button only becomes active once everything is checked.
+   Reduced-motion visitors get the finished state at once (global rule at the top). */
+.panel.build .b{animation:b-wipe .55s var(--ease) both;animation-delay:calc(var(--i) * 420ms + 150ms)}
+.panel.build .b .tag{animation:b-tag .3s var(--ease) both;animation-delay:calc(var(--i) * 420ms + 600ms)}
+.panel.build .approve{animation:b-ready .35s var(--ease) both;animation-delay:calc(var(--n) * 420ms + 300ms)}
+@keyframes b-wipe{from{clip-path:inset(0 100% 0 0);opacity:.35}to{clip-path:inset(0 0 0 0);opacity:1}}
+@keyframes b-tag{from{opacity:0;transform:scale(.85)}to{opacity:1;transform:none}}
+@keyframes b-ready{from{background:var(--line-2);color:var(--ink-2)}to{background:var(--ink);color:#fff}}
