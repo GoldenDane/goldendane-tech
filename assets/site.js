@@ -4,8 +4,8 @@ const EMAIL = 'hello@goldenda.com';
 // Interface text in the page's language (<html lang="da"> or "en").
 const DA = document.documentElement.lang === 'da';
 const T = DA
-  ? { open: 'Åbn menu', close: 'Luk menu', copy: 'Kopiér adresse', copied: 'Kopieret', copyMsg: 'Kopiér hele beskeden', copiedMsg: 'Kopieret. Indsæt den i en mail til os.', subject: 'Gennemgang af arbejdsgang: ', topic: t => 'Vi vil gerne høre om et ' + t + ' af vores proces: ' }
-  : { open: 'Open menu', close: 'Close menu', copy: 'Copy address', copied: 'Copied', copyMsg: 'Copy the whole message', copiedMsg: 'Copied. Paste it into an email to us.', subject: 'Workflow review: ', topic: t => 'We would like to hear about a ' + t + ' of our process: ' };
+  ? { open: 'Åbn menu', close: 'Luk menu', copy: 'Kopiér adresse', copied: 'Kopieret', copyMsg: 'Kopiér hele beskeden', copiedMsg: 'Kopieret. Indsæt den i en mail til os.', subject: 'Gennemgang af arbejdsgang: ', topic: t => 'Vi vil gerne høre om et ' + t + ' af vores proces: ', next: t => 'Næste eksempel: ' + t }
+  : { open: 'Open menu', close: 'Close menu', copy: 'Copy address', copied: 'Copied', copyMsg: 'Copy the whole message', copiedMsg: 'Copied. Paste it into an email to us.', subject: 'Workflow review: ', topic: t => 'We would like to hear about a ' + t + ' of our process: ', next: t => 'Next example: ' + t };
 
 document.documentElement.classList.add('js');
 document.getElementById('yr').textContent = new Date().getFullYear();
@@ -37,7 +37,7 @@ document.addEventListener('keydown', e => { if (e.key === 'Escape') setMenu(fals
   const mock = document.getElementById('mock');
   const tabs = [...mock.querySelectorAll('[role=tab]')];
   const panels = tabs.map(t => document.getElementById(t.getAttribute('aria-controls')));
-  const DUR = 8000; let i = 0, timer = null, stopped = reduce;
+  const DUR = 8000; let i = 0, timer = null, nextTimer = null, stopped = reduce;
   // Agentic build: number the steps in each panel so CSS can play them in order.
   panels.forEach(p => { const steps = [...p.querySelectorAll('.doc-line, .oline, .req, .mock-foot')];
     steps.forEach((el, k) => { el.classList.add('b'); el.style.setProperty('--i', k); }); p.style.setProperty('--n', steps.length); });
@@ -48,20 +48,30 @@ document.addEventListener('keydown', e => { if (e.key === 'Escape') setMenu(fals
     i = (n + tabs.length) % tabs.length;
     tabs.forEach((t, k) => { const on = k === i; t.setAttribute('aria-selected', on); t.tabIndex = on ? 0 : -1; panels[k].hidden = !on;
       const p = t.querySelector('.prog'); p.style.animation = 'none'; void p.offsetWidth; p.style.animation = ''; });
-    const p = panels[i], btn = p.querySelector('.approve'), f = p.querySelector('.mock-foot > span');
-    if (btn && btn.classList.contains('done')) { btn.classList.remove('done'); btn.textContent = btn.dataset.orig; btn.removeAttribute('aria-pressed'); f.innerHTML = f.dataset.orig; }
+    const p = panels[i], btn = p.querySelector('.approve:not(.next-ex)'), nx = p.querySelector('.next-ex'), f = p.querySelector('.mock-foot > span');
+    clearTimeout(nextTimer);
+    if (btn && btn.classList.contains('done')) { btn.classList.remove('done'); btn.textContent = btn.dataset.orig; btn.removeAttribute('aria-pressed'); btn.hidden = false; f.innerHTML = f.dataset.orig; f.removeAttribute('role'); }
+    if (nx) nx.hidden = true;
     build(p);
   };
   const schedule = () => { clearTimeout(timer); if (!stopped && !mock.classList.contains('paused')) timer = setTimeout(() => { show(i + 1); schedule(); }, DUR); };
   const stop = () => { stopped = true; clearTimeout(timer); mock.classList.remove('auto'); };
   tabs.forEach((t, k) => t.addEventListener('click', () => { stop(); show(k); }));
-  // Approve buttons work: the visitor plays the person who approves. Stops the rotation so they can read the result.
-  panels.forEach(p => { const f = p.querySelector('.mock-foot > span'); f.dataset.orig = f.innerHTML; });
-  mock.querySelectorAll('.approve').forEach(btn => { btn.dataset.orig = btn.textContent; btn.addEventListener('click', () => {
+  // Approve buttons work: the visitor plays the person who approves. The rotation stops so they can read the
+  // result; a moment later the button offers the next example, so the demo never ends in a dead end.
+  const label = t => t.firstChild.textContent.trim();
+  panels.forEach((p, k) => { const f = p.querySelector('.mock-foot > span'); f.dataset.orig = f.innerHTML;
+    const nx = document.createElement('button'); nx.type = 'button'; nx.className = 'approve next-ex'; nx.hidden = true;
+    nx.textContent = T.next(label(tabs[(k + 1) % tabs.length])); nx.addEventListener('click', () => { show(k + 1); tabs[i].focus({preventScroll: true}); });
+    p.querySelector('.mock-foot').appendChild(nx); });
+  mock.querySelectorAll('.approve:not(.next-ex)').forEach(btn => { btn.dataset.orig = btn.textContent; btn.addEventListener('click', () => {
     if (btn.classList.contains('done')) return;
     stop(); const p = btn.closest('.panel'); p.classList.remove('build');
     btn.classList.add('done'); btn.textContent = btn.dataset.done; btn.setAttribute('aria-pressed', 'true');
     const f = p.querySelector('.mock-foot > span'); f.innerHTML = btn.dataset.note; f.setAttribute('role', 'status');
+    const hadFocus = document.activeElement === btn, nx = p.querySelector('.next-ex');
+    clearTimeout(nextTimer);
+    nextTimer = setTimeout(() => { if (p.hidden) return; btn.hidden = true; nx.hidden = false; if (hadFocus) nx.focus({preventScroll: true}); }, reduce ? 0 : 1400);
   }); });
   mock.querySelector('[role=tablist]').addEventListener('keydown', e => {
     const d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;

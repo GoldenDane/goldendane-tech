@@ -19,9 +19,12 @@ body{margin:0;background:var(--paper);color:var(--ink);font-family:"IBM Plex San
 a{color:var(--ink)}
 .back{font-size:15px;color:var(--muted);text-decoration:none}
 .back:hover{color:var(--ink)}
-.top{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px 20px;flex-wrap:wrap}
+.top-r{display:flex;gap:18px;flex-wrap:wrap}
+.brand{display:inline-flex;align-items:center;gap:8px;font-family:"Fraunces",Georgia,serif;font-weight:500;font-size:19px;letter-spacing:-.01em;color:var(--ink);text-decoration:none}
+.brand b{font-weight:500;color:var(--gold)}
 h1,h2{font-family:"Fraunces",Georgia,serif;font-weight:500;line-height:1.15;text-wrap:balance}
-h1{font-size:40px;margin:28px 0 8px}
+h1{font-size:40px;margin:40px 0 8px}
 h2{font-size:22px;margin:36px 0 8px}
 p,li{color:var(--ink-2)}
 .meta{color:var(--muted);font-size:15px}
@@ -30,7 +33,7 @@ ul{padding-left:20px}
 </head>
 <body>
 <main class="wrap">
-  <div class="top"><a class="back" href="./">← Tilbage til goldenda.com</a><a class="back" href="../privacy.html" hreflang="en" lang="en">English</a></div>
+  <div class="top"><a class="brand" href="./" aria-label="GoldenDane, forside"><img src="../assets/brand/goldendane-mark.svg" alt="" width="28" height="28"><span>Golden<b>Dane</b></span></a><span class="top-r"><a class="back" href="./">← Tilbage til goldenda.com</a><a class="back" href="../privacy.html" hreflang="en" lang="en">English</a></span></div>
   <h1>Privatliv</h1>
   <p class="meta">GoldenDane ApS, CVR 46351789, Stengårds Allé 78, 2800 Kongens Lyngby · Kontakt: <a href="mailto:hello@goldenda.com">hello@goldenda.com</a> · <a href="tel:+4550398424">+45 50 39 84 24</a></p>
 
