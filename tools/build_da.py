@@ -17,10 +17,10 @@ src = (ROOT / "index.html").read_text(encoding="utf-8")
 FAQ = [
     ("Vi er ikke en AI-virksomhed. Er det her for os?",
      "Ja, det er netop dem, det er til. I behøver ikke data scientists eller nyt software. Hvis jeres team gentager de samme ordrer, mails, dokumenter eller procesopgaver hver uge, kan vi som regel sige i ét opkald på 30 minutter, om det kan betale sig at automatisere."),
-    ("Hvad sker der i det gratis opkald på 30 minutter?",
+    ("Hvad sker der i det første opkald?",
      "I viser os én arbejdsgang, der tager tid fra jeres team. Vi stiller nogle spørgsmål om mængder, systemer og data og siger ærligt, om AI kan hjælpe, hvordan et pilotprojekt ville se ud, og hvad det ville kræve. Ingen slides og ingen forpligtelser."),
     ("Hvad koster et pilotprojekt?",
-     "Et pilotprojekt har en fast pris, der aftales på forhånd, og omfatter én arbejdsgang over fire uger. Halvdelen betales ved start, og resten kun, hvis vi når de mål, vi har aftalt med jer. Inden da ser I et gratis resultat på tre af jeres egne tidligere sager, så I ved, hvad I køber. Vi giver jer prisen efter det første opkald, når vi kender problemets størrelse."),
+     "Et pilotprojekt har en fast pris, der aftales på forhånd, og omfatter én arbejdsgang over fire uger. Halvdelen betales ved start, og resten kun, hvis vi når de mål, vi har aftalt med jer. Inden da viser vi jer vores resultat på tre af jeres egne tidligere sager, uden beregning, så I ved, hvad I køber. Vi giver jer prisen efter det første opkald, når vi kender problemets størrelse."),
     ("Hvad sker der med vores data?",
      "Vi underskriver en databehandleraftale, før vi rører noget, holder behandlingen inden for EU, hvor det er muligt, sletter arbejdskopier, når projektet slutter, og bruger aldrig jeres data til at træne modeller for andre kunder."),
     ("Kan vi ikke bare bruge ChatGPT eller Copilot?",
@@ -32,7 +32,7 @@ FAQ = [
     ("Hvem ejer det, I bygger?",
      "Det gør I. Jeres data, jeres resultater og alt, hvad vi sætter op til jer (regler, instruktioner og konfiguration), tilhører jer. Vores generelle værktøjskasse til at læse dokumenter og måle nøjagtighed forbliver vores, og I kan bruge den, så længe I bruger løsningen. Der er ingen binding."),
     ("I er en ung virksomhed. Hvorfor skal vi stole på jer?",
-     "Godt spørgsmål. Vi er tidligt i gang, og derfor beviser vi det gratis på jeres egne dokumenter, før I betaler noget, og derfor afhænger halvdelen af pilotprisen af, at vi når de mål, vi aftaler. I arbejder direkte med de to ingeniører, der bygger jeres system, alt er dækket af en skriftlig aftale, og I kan tjekke vores registrering på virk.dk."),
+     "Godt spørgsmål. Vi er tidligt i gang, og derfor beviser vi det på jeres egne dokumenter, før I betaler noget, og derfor afhænger halvdelen af pilotprisen af, at vi når de mål, vi aftaler. I arbejder direkte med de to ingeniører, der bygger jeres system, alt er dækket af en skriftlig aftale, og I kan tjekke vores registrering på virk.dk."),
 ]
 
 TITLE = "GoldenDane · Redesign af arbejdsgange og AI-agenter til driftsteams"
@@ -112,7 +112,7 @@ R = [
     ('We automate the admin your team still does <em>by hand.</em>', 'Vi automatiserer det papirarbejde, jeres team stadig laver <em>i hånden.</em>', 1),
     ('Orders typed into the ERP. Tenders read line by line. The same customer emails, every day. We redesign that work so AI agents take the first pass and your people approve every result, proven on your own data first.',
      'Ordrer, der tastes ind i ERP-systemet. Udbud, der læses linje for linje. De samme kundemails hver dag. Vi tilrettelægger arbejdet, så AI-agenter tager første gennemgang, og jeres medarbejdere godkender hvert resultat, bevist på jeres egne data først.', 1),
-    ('Book a free 30-min call <span class="arr"', 'Book et gratis opkald på 30 min. <span class="arr"', 1),
+    ('Book a 30-minute call <span class="arr"', 'Book et opkald på 30 min. <span class="arr"', 1),
     ('<a class="btn btn-ghost" href="process-xray.html">See a sample report</a>', '<a class="btn btn-ghost" href="../process-xray.html" hreflang="en">Se en eksempelrapport</a>', 1),
     ('You talk directly to <b>Soheil and Vadim</b>, the two DTU engineers who scope, build and support your system.',
      'I taler direkte med <b>Soheil og Vadim</b>, de to DTU-ingeniører, der afgrænser, bygger og supporterer jeres system.', 1),
@@ -196,9 +196,9 @@ R = [
     ('<dd>pages read, in German</dd>', '<dd>sider læst, på tysk</dd>', 1),
     ('<dd>light-fitting positions found, <b>240 units</b> in total</dd>', '<dd>armaturpositioner fundet, <b>240 armaturer</b> i alt</dd>', 1),
     ('<dd>contingency items found alongside them</dd>', '<dd>optionsposter fundet ved siden af</dd>', 1),
-    ('<h3>Try it on your own documents</h3>\n        <p>Send us three past tenders, specifications or RFQs, with the answers you sent. Under an NDA and a data processing agreement, we show you side by side what our agent would have drafted. It\'s free.</p>',
-     '<h3>Prøv det på jeres egne dokumenter</h3>\n        <p>Send os tre tidligere udbud, specifikationer eller forespørgsler sammen med de svar, I sendte. Under en fortrolighedsaftale og en databehandleraftale viser vi jer side om side, hvad vores agent ville have skrevet. Det er gratis.</p>', 1),
-    ('Ask for a free proof <span class="arr"', 'Bed om en gratis test <span class="arr"', 1),
+    ('<h3>See it on your own documents</h3>\n        <p>Send us three past tenders, specifications or RFQs, with the answers you sent. Under an NDA and a data processing agreement, we show you side by side what our agent would have drafted, before you commit to anything.</p>',
+     '<h3>Se det på jeres egne dokumenter</h3>\n        <p>Send os tre tidligere udbud, specifikationer eller forespørgsler sammen med de svar, I sendte. Under en fortrolighedsaftale og en databehandleraftale viser vi jer side om side, hvad vores agent ville have skrevet, før I forpligter jer til noget.</p>', 1),
+    ('Request a proof <span class="arr"', 'Bed om en test <span class="arr"', 1),
     ('Our own test on public data, not a client project. In live use, your estimator checks and approves every line before anything is sent.',
      'Vores egen test på offentlige data, ikke et kundeprojekt. I drift tjekker og godkender jeres kalkulatør hver linje, før noget bliver sendt.', 1),
     ('01 · Orders and invoices</div>\n        <h3>From inbox to ERP, without retyping.</h3>',
@@ -285,11 +285,11 @@ R = [
     # how we work
     ('<div class="eyebrow">How we work</div>\n      <h2>Prove it small. Then build it properly.</h2>\n      <p class="lede">You never pay for a big project on faith. Every engagement starts with one workflow and a number we can measure, and each step earns the next.</p>',
      '<div class="eyebrow">Sådan arbejder vi</div>\n      <h2>Bevis det i det små. Byg det så ordentligt.</h2>\n      <p class="lede">I betaler aldrig for et stort projekt i blinde. Hvert forløb starter med én arbejdsgang og et tal, vi kan måle, og hvert trin skal gøre sig fortjent til det næste.</p>', 1),
-    ('<span class="when">30 min · free</span></div>\n        <h3>Discover</h3>\n        <p>You show us the workflow that eats your team\'s week. We ask how often it happens, who does it and which systems hold the data.</p>\n        <div class="out">You get an honest view of whether AI can help, and roughly how much.</div>',
-     '<span class="when">30 min · gratis</span></div>\n        <h3>Afdæk</h3>\n        <p>I viser os den arbejdsgang, der sluger jeres teams uge. Vi spørger, hvor ofte den forekommer, hvem der udfører den, og hvilke systemer der har dataene.</p>\n        <div class="out">I får en ærlig vurdering af, om AI kan hjælpe, og cirka hvor meget.</div>', 1),
+    ('<span class="when">30 minutes</span></div>\n        <h3>Discover</h3>\n        <p>You show us the workflow that eats your team\'s week. We ask how often it happens, who does it and which systems hold the data.</p>\n        <div class="out">You get an honest view of whether AI can help, and roughly how much.</div>',
+     '<span class="when">30 minutter</span></div>\n        <h3>Afdæk</h3>\n        <p>I viser os den arbejdsgang, der sluger jeres teams uge. Vi spørger, hvor ofte den forekommer, hvem der udfører den, og hvilke systemer der har dataene.</p>\n        <div class="out">I får en ærlig vurdering af, om AI kan hjælpe, og cirka hvor meget.</div>', 1),
 
-    ('<span class="when">1–2 weeks · free</span></div>\n        <h3>Free proof</h3>\n        <p>Under an NDA and a data processing agreement, you send three past cases, for example a specification and the quote you sent. We return what our agent would have drafted, side by side with yours.</p>\n        <div class="out">You see the quality on your own documents before you spend anything.</div>',
-     '<span class="when">1–2 uger · gratis</span></div>\n        <h3>Gratis test</h3>\n        <p>Under en fortrolighedsaftale og en databehandleraftale sender I tre tidligere sager, for eksempel en specifikation og det tilbud, I sendte. Vi sender det udkast, vores agent ville have lavet, tilbage side om side med jeres.</p>\n        <div class="out">I ser kvaliteten på jeres egne dokumenter, før I bruger en krone.</div>', 1),
+    ('<span class="when">1–2 weeks · no cost</span></div>\n        <h3>Proof</h3>\n        <p>Under an NDA and a data processing agreement, you send three past cases, for example a specification and the quote you sent. We return what our agent would have drafted, side by side with yours.</p>\n        <div class="out">You see the quality on your own documents before you spend anything.</div>',
+     '<span class="when">1–2 uger · uden beregning</span></div>\n        <h3>Test</h3>\n        <p>Under en fortrolighedsaftale og en databehandleraftale sender I tre tidligere sager, for eksempel en specifikation og det tilbud, I sendte. Vi sender det udkast, vores agent ville have lavet, tilbage side om side med jeres.</p>\n        <div class="out">I ser kvaliteten på jeres egne dokumenter, før I bruger en krone.</div>', 1),
     ('<span class="when">4 weeks · fixed price</span></div>\n        <h3>Pilot</h3>\n        <p>We test on 25–30 of your past cases, then two or three of your people use it on live work, measured against targets we agree up front.</p>\n        <div class="out">Half the price is paid at the start, and half only if the targets are met.</div>',
      '<span class="when">4 uger · fast pris</span></div>\n        <h3>Pilotprojekt</h3>\n        <p>Vi tester på 25–30 af jeres tidligere sager, og derefter bruger to eller tre af jeres medarbejdere løsningen i det daglige arbejde, målt mod mål, vi aftaler på forhånd.</p>\n        <div class="out">Halvdelen af prisen betales ved start, og resten kun, hvis målene nås.</div>', 1),
     ('<span class="when">After the pilot</span></div>\n        <h3>Roll out</h3>\n        <p>We build it into your systems with access control, monitoring and approval steps, train your team and extend it site by site.</p>\n        <div class="out">You get a system in daily use, with support and ongoing improvement.</div>',
@@ -367,8 +367,8 @@ R = [
     # contact
     ('<div class="eyebrow">Let\'s talk</div>\n      <h2>Which workflow eats your team\'s week?</h2>\n      <p class="lede">Tell us in two or three sentences. Here\'s what happens next:</p>',
      '<div class="eyebrow">Lad os tale sammen</div>\n      <h2>Hvilken arbejdsgang sluger jeres teams uge?</h2>\n      <p class="lede">Fortæl os det med to-tre sætninger. Det sker der bagefter:</p>', 1),
-    ('<li><span>We reply within one working day and suggest a time.</span></li>\n        <li><span>A free 30-minute call with both founders, on video or by phone.</span></li>\n        <li><span>If it\'s a fit, a free proof on three of your past cases, then a fixed-price pilot proposal. If not, we tell you.</span></li>',
-     '<li><span>Vi svarer inden for én arbejdsdag og foreslår et tidspunkt.</span></li>\n        <li><span>Et gratis opkald på 30 minutter med begge stiftere, på video eller telefon.</span></li>\n        <li><span>Hvis det passer, en gratis test på tre af jeres tidligere sager og derefter et tilbud på et pilotprojekt til fast pris. Hvis ikke, siger vi det.</span></li>', 1),
+    ('<li><span>We reply within one working day and suggest a time.</span></li>\n        <li><span>A 30-minute call with both founders, on video or by phone.</span></li>\n        <li><span>If it\'s a fit, a proof on three of your past cases, then a fixed-price pilot proposal. If not, we tell you.</span></li>',
+     '<li><span>Vi svarer inden for én arbejdsdag og foreslår et tidspunkt.</span></li>\n        <li><span>Et opkald på 30 minutter med begge stiftere, på video eller telefon.</span></li>\n        <li><span>Hvis det passer, en test på tre af jeres tidligere sager og derefter et tilbud på et pilotprojekt til fast pris. Hvis ikke, siger vi det.</span></li>', 1),
     ('mailto:hello@goldenda.com?subject=Workflow%20review', 'mailto:hello@goldenda.com?subject=Gennemgang%20af%20arbejdsgang', 1),
     ('id="copyEmail">Copy address</button>', 'id="copyEmail">Kopiér adresse</button>', 1),
     ('Prefer the phone? Call Soheil on', 'Foretrækker I telefonen? Ring til Soheil på', 1),
@@ -383,8 +383,8 @@ R = [
      'Knappen åbner en udfyldt mail til hello@goldenda.com i dit eget mailprogram. Se vores <a href="privatliv.html">privatlivspolitik</a>.', 1),
     ('Your mail app should open with the message ready to send. If nothing opened, copy your note and email it to <b>hello@goldenda.com</b>. We reply within one working day.',
      'Dit mailprogram skulle nu åbne med beskeden klar til at sende. Hvis intet åbnede, så kopiér din besked og send den til <b>hello@goldenda.com</b>. Vi svarer inden for én arbejdsdag.', 1),
-    ('<b>Founding clients</b>\n        <p>We\'re taking on three founding clients: a reduced price on an X-ray or pilot in exchange for honest feedback, and direct access to both founders throughout.</p>',
-     '<b>Stiftende kunder</b>\n        <p>Vi tager tre stiftende kunder ind: en reduceret pris på et X-ray eller pilotprojekt mod ærlig feedback og direkte adgang til begge stiftere hele vejen.</p>', 1),
+    ('<b>Founding clients</b>\n        <p>We have room for three founding clients: founding-client pricing on an X-ray or pilot, and both founders with you all the way. In return, we ask for honest feedback and, if we deliver, a reference.</p>',
+     '<b>Stiftende kunder</b>\n        <p>Vi har plads til tre stiftende kunder: en særlig pris på et X-ray eller pilotprojekt og begge stiftere med hele vejen. Til gengæld beder vi om ærlig feedback og, hvis vi leverer, en reference.</p>', 1),
 
     # footer
     ('Applied AI for operations teams. We redesign one workflow at a time so your people and AI agents do it together, and prove it on your own data first.',
