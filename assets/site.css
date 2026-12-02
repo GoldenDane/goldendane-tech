@@ -456,3 +456,6 @@ footer{background:var(--night);color:var(--night-muted);border-top:1px solid var
 @keyframes b-wipe{from{clip-path:inset(0 100% 0 0);opacity:.35}to{clip-path:inset(0 0 0 0);opacity:1}}
 @keyframes b-tag{from{opacity:0;transform:scale(.85)}to{opacity:1;transform:none}}
 @keyframes b-ready{from{background:var(--line-2);color:var(--ink-2)}to{background:var(--ink);color:#fff}}
+
+/* What we do: advise, build, run */
+.pillars{margin-bottom:28px}

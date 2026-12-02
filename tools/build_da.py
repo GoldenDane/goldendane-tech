@@ -17,6 +17,8 @@ src = (ROOT / "index.html").read_text(encoding="utf-8")
 FAQ = [
     ("Vi er ikke en AI-virksomhed. Er det her for os?",
      "Ja, det er netop dem, det er til. I behøver ikke data scientists eller nyt software. Hvis jeres team gentager de samme ordrer, mails, dokumenter eller procesopgaver hver uge, kan vi som regel sige i ét opkald på 30 minutter, om det kan betale sig at automatisere."),
+    ("Bygger I kun, eller rådgiver I også?",
+     "Begge dele. Nogle kunder starter med rådgivning: et Process X-ray eller en gennemgang af en arbejdsgang, der viser, hvor AI passer ind, og hvad det er værd. Andre ved allerede, hvilken arbejdsgang de vil have automatiseret. Uanset hvad bliver vi med gennem udviklingen og driver det, vi leverer, så vores råd bliver testet mod virkeligheden."),
     ("Hvad sker der i det første opkald?",
      "I viser os én arbejdsgang, der tager tid fra jeres team. Vi stiller nogle spørgsmål om mængder, systemer og data og siger ærligt, om AI kan hjælpe, hvordan et pilotprojekt ville se ud, og hvad det ville kræve. Ingen slides og ingen forpligtelser."),
     ("Hvad koster et pilotprojekt?",
@@ -35,11 +37,11 @@ FAQ = [
      "Godt spørgsmål. Vi er tidligt i gang, og derfor beviser vi det på jeres egne dokumenter, før I betaler noget, og derfor afhænger halvdelen af pilotprisen af, at vi når de mål, vi aftaler. I arbejder direkte med de to ingeniører, der bygger jeres system, alt er dækket af en skriftlig aftale, og I kan tjekke vores registrering på virk.dk."),
 ]
 
-TITLE = "GoldenDane · Redesign af arbejdsgange og AI-agenter til driftsteams"
-DESC = ("Københavnske ingeniører inden for anvendt AI. Vi tilrettelægger én arbejdsgang ad gangen, så jeres "
-        "medarbejdere og AI-agenter løser den sammen, og beviser det på jeres egne data først.")
-OG_DESC = ("Ordrer, udbud, specifikationer og kundemails: Vi tilrettelægger arbejdet, så AI-agenter tager første gennemgang, "
-           "og jeres medarbejdere godkender hvert resultat. Bevist på jeres egne data først.")
+TITLE = "GoldenDane · Driftsrådgivning og AI-agenter"
+DESC = ("Københavnske ingeniører inden for anvendt AI. Vi hjælper jer med at tilrettelægge driften på ny og bygger og driver "
+        "derefter AI-agenter, der arbejder side om side med jeres medarbejdere, bevist på jeres egne data først.")
+OG_DESC = ("Specifikationer, udbud, ordrer og kundemails: Vi tilrettelægger arbejdet på ny og bygger og driver derefter AI-agenter, "
+           "der tager første gennemgang, mens jeres medarbejdere godkender hvert resultat. Bevist på jeres egne data først.")
 
 org = {"@context": "https://schema.org", "@type": "ProfessionalService", "name": "GoldenDane", "legalName": "GoldenDane ApS",
        "url": "https://goldenda.com/da/", "logo": "https://goldenda.com/assets/brand/goldendane-mark.png",
@@ -48,7 +50,7 @@ org = {"@context": "https://schema.org", "@type": "ProfessionalService", "name":
        "address": {"@type": "PostalAddress", "streetAddress": "Stengårds Allé 78", "postalCode": "2800", "addressLocality": "Kongens Lyngby", "addressCountry": "DK"}, "areaServed": ["Denmark", "Sweden", "United Kingdom"],
        "founder": [{"@type": "Person", "name": "Soheil Ghoreishi", "jobTitle": "Medstifter og CEO"},
                    {"@type": "Person", "name": "Vadim Ionas", "jobTitle": "Medstifter og CTO"}],
-       "description": "Anvendt AI til driftsteams: Vi tilrettelægger én arbejdsgang ad gangen, så mennesker og AI-agenter løser den sammen, inden for ordremodtagelse, udbud og specifikationer, kundemails og Process X-rays."}
+       "description": "Driftsrådgivning og anvendt AI: Vi tilrettelægger én arbejdsgang ad gangen og bygger og driver derefter AI-agenter, der arbejder sammen med mennesker, inden for specifikation til tilbud, udbud og bud, ordremodtagelse, kundemails, produkt- og kundedata, dokumentation og Process X-rays."}
 faq = {"@context": "https://schema.org", "@type": "FAQPage",
        "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in FAQ]}
 
@@ -100,22 +102,15 @@ R = [
     ('<a class="skip" href="#main">Skip to content</a>', '<a class="skip" href="#main">Spring til indhold</a>', 1),
     ('aria-label="GoldenDane, back to top"', 'aria-label="GoldenDane, til toppen"', 1),
     ('aria-label="Main"', 'aria-label="Hovedmenu"', 1),
-    ('<li><a href="#services">Services</a></li>\n        <li><a href="#xray">Process X-ray</a></li>\n        <li><a href="#how">How we work</a></li>\n        <li><a href="#team">Team</a></li>\n        <li><a href="#faq">FAQ</a></li>',
-     '<li><a href="#services">Ydelser</a></li>\n        <li><a href="#xray">Process X-ray</a></li>\n        <li><a href="#how">Sådan arbejder vi</a></li>\n        <li><a href="#team">Team</a></li>\n        <li><a href="#faq">Spørgsmål</a></li>', 1),
     ('<a class="lang" href="da/" hreflang="da" lang="da" aria-label="Dansk version"><svg class="flag" viewBox="0 0 37 28" aria-hidden="true"><rect width="37" height="28" fill="#C8102E"/><path d="M12 0h4v28h-4zM0 12h37v4H0z" fill="#fff"/></svg><span class="lang-l">Dansk</span><span class="lang-s">DA</span></a>',
      '<a class="lang" href="../" hreflang="en" lang="en" aria-label="English version"><svg class="flag" viewBox="0 0 60 30" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><clipPath id="uk-a"><path d="M0 0v30h60V0z"/></clipPath><clipPath id="uk-b"><path d="M30 15h30v15zv15H0zH0V0zV0h30z"/></clipPath><g clip-path="url(#uk-a)"><path d="M0 0v30h60V0z" fill="#012169"/><path d="M0 0l60 30m0-30L0 30" stroke="#fff" stroke-width="6"/><path d="M0 0l60 30m0-30L0 30" clip-path="url(#uk-b)" stroke="#C8102E" stroke-width="4"/><path d="M30 0v30M0 15h60" stroke="#fff" stroke-width="10"/><path d="M30 0v30M0 15h60" stroke="#C8102E" stroke-width="6"/></g></svg><span class="lang-l">English</span><span class="lang-s">EN</span></a>', 1),
     ('<span class="long">Book a call</span><span class="short">Contact</span>', '<span class="long">Book et opkald</span><span class="short">Kontakt</span>', 1),
     ('aria-label="Open menu"', 'aria-label="Åbn menu"', 1),
 
     # hero
-    ('<div class="eyebrow">Workflow redesign and AI agents · Copenhagen</div>', '<div class="eyebrow">Redesign af arbejdsgange og AI-agenter · København</div>', 1),
     ('We automate the admin your team still does <em>by hand.</em>', 'Vi automatiserer det papirarbejde, jeres team stadig laver <em>i hånden.</em>', 1),
-    ('Orders typed into the ERP. Tenders read line by line. The same customer emails, every day. We redesign that work so AI agents take the first pass and your people approve every result, proven on your own data first.',
-     'Ordrer, der tastes ind i ERP-systemet. Udbud, der læses linje for linje. De samme kundemails hver dag. Vi tilrettelægger arbejdet, så AI-agenter tager første gennemgang, og jeres medarbejdere godkender hvert resultat, bevist på jeres egne data først.', 1),
     ('Book a 30-minute call <span class="arr"', 'Book et opkald på 30 min. <span class="arr"', 1),
     ('<a class="btn btn-ghost" href="process-xray.html">See a sample report</a>', '<a class="btn btn-ghost" href="../process-xray.html" hreflang="en">Se en eksempelrapport</a>', 1),
-    ('You talk directly to <b>Soheil and Vadim</b>, the two DTU engineers who scope, build and support your system.',
-     'I taler direkte med <b>Soheil og Vadim</b>, de to DTU-ingeniører, der afgrænser, bygger og supporterer jeres system.', 1),
 
     # hero mock
     ('aria-label="Examples of what GoldenDane systems do"', 'aria-label="Eksempler på, hvad GoldenDanes systemer gør"', 1),
@@ -132,9 +127,6 @@ R = [
      'Terrasseskruer A4 5×60<span class="sku">SKU 33-0560 · æske à 200</span></span><span class="q">12 æsker</span>', 1),
     ('Galvanised post anchor<span class="sku">SKU 41-0090 · stock 64</span></span><span class="q">80 pcs</span>',
      'Galvaniseret stolpesko<span class="sku">SKU 41-0090 · lager 64</span></span><span class="q">80 stk.</span>', 1),
-    ('<span class="tag ok">Matched</span>', '<span class="tag ok">Matchet</span>', 3),
-    ('<span class="tag check">Check</span>', '<span class="tag check">Tjek</span>', 2),
-    ('Flagged for a person', 'Markeret til en person', 1),
     ('80 anchors ordered, 64 in stock. Split the delivery or offer the 41-0095 alternative?',
      '80 stolpesko bestilt, 64 på lager. Del leverancen op eller tilbyd alternativet 41-0095?', 1),
     ('↳ Stock: warehouse 1 · Customer terms: partial delivery allowed', '↳ Lager: lager 1 · Kundevilkår: dellevering tilladt', 1),
@@ -178,15 +170,6 @@ R = [
      '<h3>Målt, ikke lovet</h3>\n      <p>Vi rapporterer nøjagtigheden på jeres egne data, før løsningen går i drift, og bliver ved med at måle bagefter.</p>', 1),
 
     # services
-    ('<div class="eyebrow">Workflows we redesign</div>\n      <h2>Agents take the first pass. Your team keeps the final say.</h2>\n      <p class="lede">These are the workflows we redesign most often. In each one, the agents work inside the systems you already use, flag anything they aren\'t sure about, and link every answer to where it came from.</p>',
-     '<div class="eyebrow">Arbejdsgange, vi tilrettelægger</div>\n      <h2>Agenterne tager første gennemgang. Jeres team har stadig det sidste ord.</h2>\n      <p class="lede">Det er de arbejdsgange, vi oftest tilrettelægger på ny. I hver af dem arbejder agenterne i de systemer, I allerede bruger, markerer alt, de er i tvivl om, og viser, hvor hvert svar kommer fra.</p>', 1),
-    ('<p class="for"><b>For</b> distributors, wholesalers, manufacturers and finance teams.</p>', '<p class="for"><b>Til</b> grossister, distributører, producenter og økonomiafdelinger.</p>', 1),
-    ('<p class="for"><b>For</b> customer service at distributors and manufacturers, and property owners.</p>', '<p class="for"><b>Til</b> kundeservice hos distributører og producenter samt ejendomsejere.</p>', 1),
-    ('03 · Tenders and specs</div>\n        <h3>Hundreds of pages, checked in minutes.</h3>',
-     '03 · Udbud og specifikationer</div>\n        <h3>Hundredvis af sider, tjekket på minutter.</h3>', 1),
-    ('<li><span>Tenders, specifications, RFQs, contracts and change orders.</span></li>\n          <li><span>Requirements, quantities and deviations, each linked to the exact page.</span></li>\n          <li><span>A draft answer, bid or quote for your expert to check and approve.</span></li>',
-     '<li><span>Udbud, specifikationer, forespørgsler, kontrakter og ændringsordrer.</span></li>\n          <li><span>Krav, mængder og afvigelser, hver med henvisning til den præcise side.</span></li>\n          <li><span>Et udkast til svar, bud eller tilbud, som jeres fagperson tjekker og godkender.</span></li>', 1),
-    ('<p class="for"><b>For</b> manufacturers that quote, construction, engineering and facility services.</p>', '<p class="for"><b>Til</b> producenter, der giver tilbud, byggeri, rådgivende ingeniører og facility services.</p>', 1),
 
     # proof
     ('<div class="eyebrow">Our own test · public documents</div>\n      <h2>We ran our tender agent on a real 62-page tender.</h2>',
@@ -201,28 +184,16 @@ R = [
     ('Request a proof <span class="arr"', 'Bed om en test <span class="arr"', 1),
     ('Our own test on public data, not a client project. In live use, your estimator checks and approves every line before anything is sent.',
      'Vores egen test på offentlige data, ikke et kundeprojekt. I drift tjekker og godkender jeres kalkulatør hver linje, før noget bliver sendt.', 1),
-    ('01 · Orders and invoices</div>\n        <h3>From inbox to ERP, without retyping.</h3>',
-     '01 · Ordrer og fakturaer</div>\n        <h3>Fra indbakke til ERP, uden at taste igen.</h3>', 1),
-    ('<li><span>Reads orders, quotes and invoices from email and PDF.</span></li>\n          <li><span>Matches customers, items and prices against your own master data.</span></li>\n          <li><span>Posts clean orders to your ERP and sends the exceptions to a person.</span></li>',
-     '<li><span>Læser ordrer, tilbud og fakturaer fra mail og PDF.</span></li>\n          <li><span>Matcher kunder, varer og priser med jeres egne stamdata.</span></li>\n          <li><span>Lægger rene ordrer i jeres ERP og sender undtagelserne til en person.</span></li>', 1),
-    ('02 · Customer emails</div>\n        <h3>Replies drafted from your own policies.</h3>',
-     '02 · Kundemails</div>\n        <h3>Svarudkast ud fra jeres egne regler.</h3>', 1),
-    ('<li><span>Sorts incoming email by topic and urgency.</span></li>\n          <li><span>Drafts answers using your order data, policies and tone of voice.</span></li>\n          <li><span>Nothing is sent until someone on your team approves it.</span></li>',
-     '<li><span>Sorterer indgående mails efter emne og hast.</span></li>\n          <li><span>Skriver svarudkast ud fra jeres ordredata, regler og tone.</span></li>\n          <li><span>Intet bliver sendt, før en fra jeres team har godkendt det.</span></li>', 1),
     ('<div class="eyebrow">Not sure where to start?</div>\n        <h3>Begin with a two-week Process X-ray.</h3>\n        <p>We analyse one export from your ERP, ticketing or case system and show you where work really waits, loops and piles up. No system access, fixed price.</p>\n        <p><a class="link" href="#xray">How the X-ray works →</a></p>',
      '<div class="eyebrow">I tvivl om, hvor I skal starte?</div>\n        <h3>Start med et Process X-ray på to uger.</h3>\n        <p>Vi analyserer ét udtræk fra jeres ERP-, ticket- eller sagssystem og viser, hvor arbejdet faktisk venter, går i ring og hober sig op. Ingen systemadgang, fast pris.</p>\n        <p><a class="link" href="#xray">Sådan virker et X-ray →</a></p>', 1),
 
     # who we help
     ('<div class="eyebrow">Who we help</div>\n      <h2>For companies whose experts spend their days in documents.</h2>\n      <p class="lede">You don\'t need to be technical, and you don\'t need new software. These are the teams we work with most.</p>',
      '<div class="eyebrow">Hvem vi hjælper</div>\n      <h2>Til virksomheder, hvis fagfolk bruger dagen på dokumenter.</h2>\n      <p class="lede">I behøver ikke være tekniske, og I behøver ikke nyt software. Det er de teams, vi oftest arbejder med.</p>', 1),
-    ('<h3>Manufacturers that quote</h3><p>Specifications and RFQs matched to your catalogue, and a draft quote for your engineer to approve.</p>',
-     '<h3>Producenter, der giver tilbud</h3><p>Specifikationer og forespørgsler matchet med jeres katalog og et tilbudsudkast, som jeres ingeniør godkender.</p>', 1),
     ('<h3>Distributors and wholesalers</h3><p>Orders from email and PDF entered in the ERP. Products matched, exceptions sent to a person.</p>',
      '<h3>Grossister og distributører</h3><p>Ordrer fra mail og PDF lagt ind i ERP-systemet. Varer matchet, undtagelser sendt til en person.</p>', 1),
     ('<h3>Construction, installation and engineering</h3><p>Tenders turned into requirement lists and a pricing basis. Change orders tracked to their source.</p>',
      '<h3>Byggeri, installation og ingeniørarbejde</h3><p>Udbud omsat til kravlister og prisgrundlag. Ændringsordrer sporet tilbage til kilden.</p>', 1),
-    ('<h3>Engineering and IT consultancies</h3><p>Bids drafted from your own references and CVs, with the right people matched to each tender.</p>',
-     '<h3>Rådgivende ingeniør- og IT-virksomheder</h3><p>Tilbud skrevet ud fra jeres egne referencer og CV\'er, med de rette folk matchet til hvert udbud.</p>', 1),
     ('<h3>Property owners and facility services</h3><p>Tenant requests sorted and answered in draft. Service contracts turned into a plan for each site.</p>',
      '<h3>Ejendomsejere og facility services</h3><p>Lejerhenvendelser sorteret og besvaret i udkast. Servicekontrakter omsat til en plan for hver lokation.</p>', 1),
     ('<h3>Groups built through acquisitions</h3><p>Many companies doing the same admin in different systems. One redesigned workflow they can all use.</p>',
@@ -321,14 +292,14 @@ R = [
      '<h3>Jeres data forbliver jeres</h3><p>Datahåndteringen aftales skriftligt, før vi starter. Data bruges aldrig til at træne modeller for andre.</p>', 1),
 
     # team
-    ('<div class="eyebrow">Who you\'ll work with</div>\n      <h2>Two engineers. No account managers in between.</h2>\n      <p class="lede">GoldenDane is a small, focused team from DTU, the Technical University of Denmark. The people you meet on the first call are the people who build and support your system.</p>',
-     '<div class="eyebrow">Dem, I arbejder med</div>\n      <h2>To ingeniører. Ingen mellemled.</h2>\n      <p class="lede">GoldenDane er et lille, fokuseret team fra DTU, Danmarks Tekniske Universitet. Dem, I møder i første opkald, er dem, der bygger og supporterer jeres system.</p>', 1),
+    ('<div class="eyebrow">Who you\'ll work with</div>\n      <h2>Two engineers. No account managers in between.</h2>\n      <p class="lede">GoldenDane is a small, focused team from DTU, the Technical University of Denmark. The people you meet on the first call are the people who advise you, build your system and run it.</p>',
+     '<div class="eyebrow">Dem, I arbejder med</div>\n      <h2>To ingeniører. Ingen mellemled.</h2>\n      <p class="lede">GoldenDane er et lille, fokuseret team fra DTU, Danmarks Tekniske Universitet. Dem, I møder i første opkald, er dem, der rådgiver jer, bygger jeres system og driver det.</p>', 1),
     ('<div class="role">Co-founder · CEO</div>', '<div class="role">Medstifter · CEO</div>', 1),
-    ('<p>Soheil leads client work: he maps your workflow, scopes the pilot and makes sure results are measured in hours and kroner, not buzzwords. Background in Human-Centered Artificial Intelligence at DTU.</p>\n          <p class="does">Your first call and your main contact.</p>',
-     '<p>Soheil leder kundearbejdet: han kortlægger jeres arbejdsgang, afgrænser pilotprojektet og sørger for, at resultaterne måles i timer og kroner, ikke i buzzwords. Baggrund i Human-Centered Artificial Intelligence på DTU.</p>\n          <p class="does">Jeres første opkald og jeres faste kontakt.</p>', 1),
+    ('<p>Soheil leads client work: he maps your workflow, redesigns it with your team, scopes the pilot and makes sure results are measured in hours and kroner, not buzzwords. Background in Human-Centered Artificial Intelligence at DTU.</p>\n          <p class="does">Your first call and your main contact.</p>',
+     '<p>Soheil leder kundearbejdet: han kortlægger jeres arbejdsgang, tilrettelægger den på ny sammen med jeres team, afgrænser pilotprojektet og sørger for, at resultaterne måles i timer og kroner, ikke i buzzwords. Baggrund i Human-Centered Artificial Intelligence på DTU.</p>\n          <p class="does">Jeres første opkald og jeres faste kontakt.</p>', 1),
     ('<div class="role">Co-founder · CTO</div>', '<div class="role">Medstifter · CTO</div>', 1),
-    ('<p>International Physics Olympiad medallist with a background in algorithms, applied mathematics and machine learning. Vadim designs and builds the systems, from document pipelines to optimisation models.</p>\n          <p class="does">Builds and tests your system.</p>',
-     '<p>Medaljevinder ved Den Internationale Fysikolympiade med baggrund i algoritmer, anvendt matematik og machine learning. Vadim designer og bygger systemerne, fra dokumentbehandling til optimeringsmodeller.</p>\n          <p class="does">Bygger og tester jeres system.</p>', 1),
+    ('<p>International Physics Olympiad medallist with a background in algorithms, applied mathematics and machine learning. Vadim designs, builds and runs the agents, from document pipelines to optimisation models.</p>\n          <p class="does">Builds, tests and runs your system.</p>',
+     '<p>Medaljevinder ved Den Internationale Fysikolympiade med baggrund i algoritmer, anvendt matematik og machine learning. Vadim designer, bygger og driver agenterne, fra dokumentbehandling til optimeringsmodeller.</p>\n          <p class="does">Bygger, tester og driver jeres system.</p>', 1),
     ('<span><i aria-hidden="true"></i>Based in Lyngby, next to DTU</span>', '<span><i aria-hidden="true"></i>Baseret i Lyngby, tæt på DTU</span>', 1),
     ('<span><i aria-hidden="true"></i>Reply within one working day</span>', '<span><i aria-hidden="true"></i>Svar inden for én arbejdsdag</span>', 1),
 
@@ -338,10 +309,6 @@ R = [
      'Noget andet? Skriv til <a class="link" href="mailto:hello@goldenda.com">hello@goldenda.com</a> eller ring på', 1),
 
     # redesign section
-    ('<div class="eyebrow">Redesign first, then automate</div>', '<div class="eyebrow">Redesign først, automatisér bagefter</div>', 1),
-    ("<h2>Don't bolt AI onto the old process. Redesign the work around it.</h2>", '<h2>Sæt ikke AI oven på den gamle proces. Tilrettelæg arbejdet omkring den.</h2>', 1),
-    ('The largest consultancies now give their biggest clients the same advice: AI pays off when the workflow is redesigned around it, so agents and people each do what they do best. We bring that approach to small and mid-sized companies, one workflow at a time, without a reorganisation.',
-     'De største konsulenthuse giver nu deres største kunder det samme råd: AI betaler sig, når arbejdsgangen bliver tilrettelagt omkring den, så agenter og mennesker hver gør det, de er bedst til. Vi bringer den tilgang til små og mellemstore virksomheder, én arbejdsgang ad gangen og uden en omorganisering.', 1),
     ('<div class="ho-tag">AI agents take</div>', '<div class="ho-tag">AI-agenter tager sig af</div>', 1),
     ('<li>Reading every order, email and document as it arrives</li>', '<li>At læse hver ordre, mail og hvert dokument, når det kommer ind</li>', 1),
     ('<li>Checking it against your price lists, stock, contracts and rules</li>', '<li>At tjekke det mod jeres prislister, lager, kontrakter og regler</li>', 1),
@@ -354,12 +321,6 @@ R = [
     ('<li>Handling exceptions and judgement calls</li>', '<li>At håndtere undtagelser og træffe vurderinger</li>', 1),
     ('<li>Talking to customers and suppliers</li>', '<li>At tale med kunder og leverandører</li>', 1),
     ('<li>Deciding how the rules change</li>', '<li>At beslutte, hvordan reglerne skal ændres</li>', 1),
-    ('<li><b>See the work as it really runs.</b> A Process X-ray of your system logs, or a working session with the people who do the job.</li>',
-     '<li><b>Se arbejdet, som det reelt foregår.</b> Et Process X-ray af jeres systemlogs eller en arbejdssession med de medarbejdere, der udfører opgaven.</li>', 1),
-    ('<li><b>Redesign who does what.</b> Which steps an agent takes, where a person decides, and which steps nobody needs any more.</li>',
-     '<li><b>Fordel opgaverne på ny.</b> Hvilke trin en agent tager, hvor et menneske beslutter, og hvilke trin ingen har brug for længere.</li>', 1),
-    ('<li><b>Build the agents and measure them</b> against the old way, on your own data, before anyone relies on them.</li>',
-     '<li><b>Byg agenterne og mål dem</b> mod den gamle måde på jeres egne data, før nogen stoler på dem.</li>', 1),
 
     ('Why it matters: nearly three in four of the companies getting the most value from AI had redesigned their workflows, against about one in four of everyone else. Source: <a class="link" href="https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai" rel="noopener">McKinsey, The state of AI in 2026</a>',
      'Derfor betyder det noget: Næsten tre ud af fire af de virksomheder, der får mest ud af AI, havde redesignet deres arbejdsgange, mod omkring én ud af fire blandt alle andre. Kilde: <a class="link" href="https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai" rel="noopener" hreflang="en">McKinsey, The state of AI in 2026 (på engelsk)</a>', 1),
@@ -387,15 +348,74 @@ R = [
      '<b>Stiftende kunder</b>\n        <p>Vi har plads til tre stiftende kunder: en særlig pris på et X-ray eller pilotprojekt og begge stiftere med hele vejen. Til gengæld beder vi om ærlig feedback og, hvis vi leverer, en reference.</p>', 1),
 
     # footer
-    ('Applied AI for operations teams. We redesign one workflow at a time so your people and AI agents do it together, and prove it on your own data first.',
-     'Anvendt AI til driftsteams. Vi tilrettelægger én arbejdsgang ad gangen, så jeres medarbejdere og AI-agenter løser den sammen, og beviser det på jeres egne data først.', 1),
     ('<h4>Company</h4>', '<h4>Virksomhed</h4>', 1),
     ('<li>Stengårds Allé 78<br>2800 Kongens Lyngby, Denmark</li>', '<li>Stengårds Allé 78<br>2800 Kongens Lyngby</li>', 1),
     ('<h4>Explore</h4>', '<h4>Mere</h4>', 1),
-    ('<li><a href="#services">Services</a></li>\n        <li><a href="process-xray.html">Sample Process X-ray</a></li>\n        <li><a href="#how">How we work</a></li>\n        <li><a href="privacy.html">Privacy</a></li>\n        <li><a href="da/" hreflang="da" lang="da">Dansk</a></li>',
-     '<li><a href="#services">Ydelser</a></li>\n        <li><a href="../process-xray.html" hreflang="en">Eksempel på Process X-ray (engelsk)</a></li>\n        <li><a href="#how">Sådan arbejder vi</a></li>\n        <li><a href="privatliv.html">Privatliv</a></li>\n        <li><a href="../" hreflang="en" lang="en">English</a></li>', 1),
+    ('<li><a href="#what">What we do</a></li>\n        <li><a href="#services">Use cases</a></li>\n        <li><a href="process-xray.html">Sample Process X-ray</a></li>\n        <li><a href="#how">How we work</a></li>\n        <li><a href="privacy.html">Privacy</a></li>\n        <li><a href="da/" hreflang="da" lang="da">Dansk</a></li>',
+     '<li><a href="#what">Det gør vi</a></li>\n        <li><a href="#services">Anvendelser</a></li>\n        <li><a href="../process-xray.html" hreflang="en">Eksempel på Process X-ray (engelsk)</a></li>\n        <li><a href="#how">Sådan arbejder vi</a></li>\n        <li><a href="privatliv.html">Privatliv</a></li>\n        <li><a href="../" hreflang="en" lang="en">English</a></li>', 1),
     ('<span>No cookies, no tracking on this site.</span>', '<span>Ingen cookies og ingen sporing på dette website.</span>', 1),
     ('<script src="assets/site.js"></script>', '<script src="../assets/site.js"></script>', 1),
+    # repositioning (Dec 2026): advise, build, run; use cases; spec-to-quote demo
+    ('<li><a href="#what">What we do</a></li>\n        <li><a href="#services">Use cases</a></li>\n        <li><a href="#how">How we work</a></li>\n        <li><a href="#team">Team</a></li>\n        <li><a href="#faq">FAQ</a></li>',
+     '<li><a href="#what">Det gør vi</a></li>\n        <li><a href="#services">Anvendelser</a></li>\n        <li><a href="#how">Sådan arbejder vi</a></li>\n        <li><a href="#team">Team</a></li>\n        <li><a href="#faq">Spørgsmål</a></li>', 1),
+    ('<div class="eyebrow">Operations consulting and AI agents · Copenhagen</div>',
+     '<div class="eyebrow">Driftsrådgivning og AI-agenter · København</div>', 1),
+    ('Specifications turned into quotes by hand. Orders typed into the ERP. Tenders read line by line. We help you redesign that work, then build and run the AI agents that take the first pass, with your people approving every result.',
+     'Specifikationer, der omsættes til tilbud i hånden. Ordrer, der tastes ind i ERP-systemet. Udbud, der læses linje for linje. Vi hjælper jer med at tilrettelægge arbejdet på ny og bygger og driver derefter de AI-agenter, der tager første gennemgang, mens jeres medarbejdere godkender hvert resultat.', 1),
+    ('You talk directly to <b>Soheil and Vadim</b>, the two DTU engineers who redesign the work with you, build the agents and run them.',
+     'I taler direkte med <b>Soheil og Vadim</b>, de to DTU-ingeniører, der tilrettelægger arbejdet med jer, bygger agenterne og driver dem.', 1),
+    ('<span class="tag ok">Matched</span>',
+     '<span class="tag ok">Matchet</span>', 5),
+    ('<span class="tag check">Check</span>',
+     '<span class="tag check">Tjek</span>', 3),
+    ('Flagged for a person',
+     'Markeret til en person', 2),
+    ('>Spec → quote<span',
+     '>Spec → tilbud<span', 1),
+    ('Specification → quote</span><span>11:05</span>',
+     'Specifikation → tilbud</span><span>11:05</span>', 1),
+    ('Luminaire schedule, office building · rev C',
+     'Armaturliste, kontorbyggeri · rev. C', 1),
+    ('18 pages · read in 40 s',
+     '18 sider · læst på 40 s', 1),
+    ('L1 · Recessed downlight 24 W, 3000 K, IP44<span class="sku">Your range: DL-240 · brand A</span></span><span class="q">120 pcs</span>',
+     'L1 · Indbygningsdownlight 24 W, 3000 K, IP44<span class="sku">Jeres sortiment: DL-240 · brand A</span></span><span class="q">120 stk.</span>', 1),
+    ('L2 · Linear pendant 40 W, UGR &lt; 19, DALI<span class="sku">Your range: LP-1200 · brand B</span></span><span class="q">64 pcs</span>',
+     'L2 · Lineær pendel 40 W, UGR &lt; 19, DALI<span class="sku">Jeres sortiment: LP-1200 · brand B</span></span><span class="q">64 stk.</span>', 1),
+    ('L3 · Emergency exit sign, 3 h<span class="sku">No exact match · 2 alternatives</span></span><span class="q">18 pcs</span>',
+     'L3 · Nødudgangsskilt, 3 t<span class="sku">Intet præcist match · 2 alternativer</span></span><span class="q">18 stk.</span>', 1),
+    ('L3 needs 3 hours on battery. Offer EX-30 (3 h, brand A), with EX-20 (2 h, lower price) as an alternative?',
+     'L3 kræver 3 timers batteridrift. Tilbyd EX-30 (3 t, brand A) med EX-20 (2 t, lavere pris) som alternativ?', 1),
+    ('↳ Specification p. 6 §2.4 · Data sheets EX-30, EX-20',
+     '↳ Specifikation s. 6 §2.4 · Datablade EX-30, EX-20', 1),
+    ('<b>3</b> positions · <b>1</b> needs a human · draft quote ready',
+     '<b>3</b> positioner · <b>1</b> kræver en person · tilbudsudkast klar', 1),
+    ('<button class="approve" type="button" data-done="Approved ✓" data-note="Draft quote approved · sent to your quoting system · logged">Approve quote</button>',
+     '<button class="approve" type="button" data-done="Godkendt ✓" data-note="Tilbudsudkastet er godkendt · sendt til jeres tilbudssystem · logget">Godkend tilbud</button>', 1),
+    ('    <div class="section-head">\n      <div class="eyebrow">What we do</div>\n      <h2>We redesign the work, then build and run the agents that do it with your people.</h2>\n      <p class="lede">The largest consultancies now give their biggest clients the same advice: AI pays off when the workflow is redesigned around it, so agents and people each do what they do best. We bring that to mid-sized companies from start to finish: we advise, we build, and we run what we build, one workflow at a time.</p>\n    </div>\n',
+     '    <div class="section-head">\n      <div class="eyebrow">Det gør vi</div>\n      <h2>Vi tilrettelægger arbejdet på ny og bygger og driver de agenter, der løser det sammen med jeres medarbejdere.</h2>\n      <p class="lede">De største konsulenthuse giver nu deres største kunder det samme råd: AI betaler sig, når arbejdsgangen bliver tilrettelagt omkring den, så agenter og mennesker hver gør det, de er bedst til. Vi tager den tilgang til mellemstore virksomheder hele vejen: Vi rådgiver, vi bygger, og vi driver det, vi bygger, én arbejdsgang ad gangen.</p>\n    </div>\n', 1),
+    ('    <div class="process pillars">\n      <div class="stage reveal">\n        <div class="stage-top"><span class="stage-n">1</span><span class="when">Advise</span></div>\n        <h3>Redesign the work</h3>\n        <p>We map how the work really runs, with the people who do it and the data your systems already hold. Then we decide together which steps an agent takes, where a person decides, and which steps nobody needs any more.</p>\n        <div class="out">You get a redesigned workflow and a business case in hours and kroner.</div>\n      </div>\n      <div class="stage reveal">\n        <div class="stage-top"><span class="stage-n">2</span><span class="when">Build</span></div>\n        <h3>Build the agents</h3>\n        <p>Agents that read documents and emails, check them against your data and rules, and draft the entry, the reply or the quote. We start with the simplest design that works and test it on your own past cases.</p>\n        <div class="out">You see the accuracy on your own data before anyone relies on it.</div>\n      </div>\n      <div class="stage reveal">\n        <div class="stage-top"><span class="stage-n">3</span><span class="when">Run</span></div>\n        <h3>Deploy and run them</h3>\n        <p>We connect the agents to your ERP, CRM and inbox, with access control, approval steps and a log of every action. We train your team, monitor the results and keep improving them.</p>\n        <div class="out">You get a system in daily use, and one party responsible for it: us.</div>\n      </div>\n    </div>\n',
+     '    <div class="process pillars">\n      <div class="stage reveal">\n        <div class="stage-top"><span class="stage-n">1</span><span class="when">Rådgivning</span></div>\n        <h3>Tilrettelæg arbejdet på ny</h3>\n        <p>Vi kortlægger, hvordan arbejdet reelt foregår, sammen med dem, der udfører det, og ud fra de data, jeres systemer allerede har. Derefter beslutter vi sammen, hvilke trin en agent tager, hvor et menneske beslutter, og hvilke trin ingen har brug for længere.</p>\n        <div class="out">I får en ny arbejdsgang og en business case i timer og kroner.</div>\n      </div>\n      <div class="stage reveal">\n        <div class="stage-top"><span class="stage-n">2</span><span class="when">Udvikling</span></div>\n        <h3>Byg agenterne</h3>\n        <p>Agenter, der læser dokumenter og mails, tjekker dem mod jeres data og regler og skriver udkast til indtastningen, svaret eller tilbuddet. Vi starter med det enkleste design, der virker, og tester det på jeres egne tidligere sager.</p>\n        <div class="out">I ser nøjagtigheden på jeres egne data, før nogen stoler på den.</div>\n      </div>\n      <div class="stage reveal">\n        <div class="stage-top"><span class="stage-n">3</span><span class="when">Drift</span></div>\n        <h3>Sæt dem i drift</h3>\n        <p>Vi kobler agenterne på jeres ERP, CRM og indbakke med adgangsstyring, godkendelsestrin og en log over hver handling. Vi træner jeres team, overvåger resultaterne og forbedrer dem løbende.</p>\n        <div class="out">I får et system i daglig brug og én part, der har ansvaret: os.</div>\n      </div>\n    </div>\n', 1),
+    ('      <article class="svc reveal">\n        <div class="svc-k"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h10l4 4v14H5z"/><path d="M15 3v4h4M8 11h4M8 15h4M14.5 14.5l1.5 1.5 2.5-3"/></svg></i>01 · Specifications and quotes</div>\n        <h3>From specification to draft quote.</h3>\n        <ul>\n          <li><span>Reads specifications, luminaire and equipment schedules, drawings and RFQs.</span></li>\n          <li><span>Matches each requirement to your range, across brands, with alternatives where nothing fits exactly.</span></li>\n          <li><span>Drafts the quote for your engineer or estimator to check and approve.</span></li>\n        </ul>\n        <p class="for"><b>For</b> manufacturers and suppliers that quote: lighting, building products, industrial equipment.</p>\n      </article>\n',
+     '      <article class="svc reveal">\n        <div class="svc-k"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h10l4 4v14H5z"/><path d="M15 3v4h4M8 11h4M8 15h4M14.5 14.5l1.5 1.5 2.5-3"/></svg></i>01 · Specifikationer og tilbud</div>\n        <h3>Fra specifikation til tilbudsudkast.</h3>\n        <ul>\n          <li><span>Læser specifikationer, armatur- og udstyrslister, tegninger og forespørgsler.</span></li>\n          <li><span>Matcher hvert krav med jeres sortiment på tværs af brands, med alternativer, hvor intet passer præcist.</span></li>\n          <li><span>Skriver tilbudsudkastet, som jeres ingeniør eller kalkulatør tjekker og godkender.</span></li>\n        </ul>\n        <p class="for"><b>Til</b> producenter og leverandører, der giver tilbud: belysning, byggevarer, industriudstyr.</p>\n      </article>\n', 1),
+    ('      <article class="svc reveal">\n        <div class="svc-k"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 13h7M9 17h5"/></svg></i>02 · Tenders and bids</div>\n        <h3>Hundreds of pages, checked in minutes.</h3>\n        <ul>\n          <li><span>Tenders, contracts, change orders and framework agreements.</span></li>\n          <li><span>Every requirement, quantity and deviation, linked to the exact page.</span></li>\n          <li><span>A compliance list, a pricing basis and draft answers from your own references.</span></li>\n        </ul>\n        <p class="for"><b>For</b> construction, engineering, facility services and consultancies.</p>\n      </article>\n',
+     '      <article class="svc reveal">\n        <div class="svc-k"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 13h7M9 17h5"/></svg></i>02 · Udbud og bud</div>\n        <h3>Hundredvis af sider, tjekket på minutter.</h3>\n        <ul>\n          <li><span>Udbud, kontrakter, ændringsordrer og rammeaftaler.</span></li>\n          <li><span>Hvert krav, hver mængde og hver afvigelse med henvisning til den præcise side.</span></li>\n          <li><span>En kravliste, et prisgrundlag og svarudkast ud fra jeres egne referencer.</span></li>\n        </ul>\n        <p class="for"><b>Til</b> byggeri, rådgivende ingeniører, facility services og konsulentvirksomheder.</p>\n      </article>\n', 1),
+    ('      <article class="svc reveal">\n        <div class="svc-k"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16v16H4zM4 9h16M9 9v11"/></svg></i>03 · Orders and invoices</div>\n        <h3>From inbox to ERP, without retyping.</h3>\n        <ul>\n          <li><span>Reads orders, quotes and invoices from email and PDF.</span></li>\n          <li><span>Matches customers, items and prices against your own master data.</span></li>\n          <li><span>Posts clean orders to your ERP and sends the exceptions to a person.</span></li>\n        </ul>\n        <p class="for"><b>For</b> distributors, wholesalers, manufacturers and finance teams.</p>\n      </article>\n',
+     '      <article class="svc reveal">\n        <div class="svc-k"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16v16H4zM4 9h16M9 9v11"/></svg></i>03 · Ordrer og fakturaer</div>\n        <h3>Fra indbakke til ERP, uden at taste igen.</h3>\n        <ul>\n          <li><span>Læser ordrer, tilbud og fakturaer fra mail og PDF.</span></li>\n          <li><span>Matcher kunder, varer og priser med jeres egne stamdata.</span></li>\n          <li><span>Lægger rene ordrer i jeres ERP og sender undtagelserne til en person.</span></li>\n        </ul>\n        <p class="for"><b>Til</b> grossister, distributører, producenter og økonomiafdelinger.</p>\n      </article>\n', 1),
+    ('      <article class="svc reveal">\n        <div class="svc-k"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18v12H3z"/><path d="M3 7l9 6 9-6"/></svg></i>04 · Customer emails</div>\n        <h3>Replies drafted from your own policies.</h3>\n        <ul>\n          <li><span>Sorts incoming email by topic and urgency.</span></li>\n          <li><span>Drafts answers using your order data, policies and tone of voice.</span></li>\n          <li><span>Nothing is sent until someone on your team approves it.</span></li>\n        </ul>\n        <p class="for"><b>For</b> customer service at distributors and manufacturers, and property owners.</p>\n      </article>\n',
+     '      <article class="svc reveal">\n        <div class="svc-k"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18v12H3z"/><path d="M3 7l9 6 9-6"/></svg></i>04 · Kundemails</div>\n        <h3>Svarudkast ud fra jeres egne regler.</h3>\n        <ul>\n          <li><span>Sorterer indgående mails efter emne og hast.</span></li>\n          <li><span>Skriver svarudkast ud fra jeres ordredata, regler og tone.</span></li>\n          <li><span>Intet bliver sendt, før en fra jeres team har godkendt det.</span></li>\n        </ul>\n        <p class="for"><b>Til</b> kundeservice hos distributører og producenter samt ejendomsejere.</p>\n      </article>\n', 1),
+    ('      <article class="svc reveal">\n        <div class="svc-k"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v12c0 1.7 3.1 3 7 3s7-1.3 7-3V6M5 12c0 1.7 3.1 3 7 3s7-1.3 7-3"/></svg></i>05 · Product and customer data</div>\n        <h3>One trusted view across systems.</h3>\n        <ul>\n          <li><span>Matches products, customers and suppliers across ERPs, CRMs and brands.</span></li>\n          <li><span>Flags duplicates and conflicts instead of guessing.</span></li>\n          <li><span>Your people approve every merge, so the result can be trusted.</span></li>\n        </ul>\n        <p class="for"><b>For</b> groups built through acquisitions, and anyone moving to a new system.</p>\n      </article>\n',
+     '      <article class="svc reveal">\n        <div class="svc-k"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v12c0 1.7 3.1 3 7 3s7-1.3 7-3V6M5 12c0 1.7 3.1 3 7 3s7-1.3 7-3"/></svg></i>05 · Produkt- og kundedata</div>\n        <h3>Ét pålideligt overblik på tværs af systemer.</h3>\n        <ul>\n          <li><span>Matcher produkter, kunder og leverandører på tværs af ERP- og CRM-systemer og brands.</span></li>\n          <li><span>Markerer dubletter og modstrid i stedet for at gætte.</span></li>\n          <li><span>Jeres medarbejdere godkender hver sammenlægning, så resultatet er til at stole på.</span></li>\n        </ul>\n        <p class="for"><b>Til</b> koncerner bygget gennem opkøb og alle, der skifter til et nyt system.</p>\n      </article>\n', 1),
+    ('      <article class="svc reveal">\n        <div class="svc-k"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="13" rx="2"/><path d="M8 7h8M8 10.5h5M10 16l-1 5 3-2 3 2-1-5"/></svg></i>06 · Documentation and compliance</div>\n        <h3>Certificates and paperwork, assembled and checked.</h3>\n        <ul>\n          <li><span>Collects data sheets, certificates and declarations for each order or project.</span></li>\n          <li><span>Checks them against the customer\'s requirements and flags what\'s missing or out of date.</span></li>\n          <li><span>Assembles the documentation package for a person to sign off.</span></li>\n        </ul>\n        <p class="for"><b>For</b> manufacturers, construction and installation companies.</p>\n      </article>\n',
+     '      <article class="svc reveal">\n        <div class="svc-k"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="13" rx="2"/><path d="M8 7h8M8 10.5h5M10 16l-1 5 3-2 3 2-1-5"/></svg></i>06 · Dokumentation og compliance</div>\n        <h3>Certifikater og papirer, samlet og tjekket.</h3>\n        <ul>\n          <li><span>Samler datablade, certifikater og erklæringer til hver ordre eller hvert projekt.</span></li>\n          <li><span>Tjekker dem mod kundens krav og markerer, hvad der mangler eller er forældet.</span></li>\n          <li><span>Samler dokumentationspakken, som en person skriver under på.</span></li>\n        </ul>\n        <p class="for"><b>Til</b> producenter, byggeri og installationsvirksomheder.</p>\n      </article>\n', 1),
+    ('    <div class="section-head">\n      <div class="eyebrow">Where agents help</div>\n      <h2>Agents take the first pass. Your team keeps the final say.</h2>\n      <p class="lede">These are the workflows we redesign most often. In each one, the agents work inside the systems you already use, flag anything they aren\'t sure about, and link every answer to where it came from.</p>\n    </div>\n',
+     '    <div class="section-head">\n      <div class="eyebrow">Her hjælper agenterne</div>\n      <h2>Agenterne tager første gennemgang. Jeres team har stadig det sidste ord.</h2>\n      <p class="lede">Det er de arbejdsgange, vi oftest tilrettelægger på ny. I hver af dem arbejder agenterne i de systemer, I allerede bruger, markerer alt, de er i tvivl om, og viser, hvor hvert svar kommer fra.</p>\n    </div>\n', 1),
+    ('<h3>Manufacturers that quote</h3><p>Specifications and RFQs matched to your range across brands, and a draft quote for your engineer to approve.</p>',
+     '<h3>Producenter, der giver tilbud</h3><p>Specifikationer og forespørgsler matchet med jeres sortiment på tværs af brands og et tilbudsudkast, som jeres ingeniør godkender.</p>', 1),
+    ('<h3>Engineering and IT consultancies</h3><p>Bids drafted from your own references and past projects, with every tender requirement tracked to an answer.</p>',
+     '<h3>Rådgivende ingeniør- og IT-virksomheder</h3><p>Tilbud skrevet ud fra jeres egne referencer og tidligere projekter, med hvert krav i udbuddet sporet til et svar.</p>', 1),
+    ('Operations consulting and AI agents. We redesign one workflow at a time, then build and run the agents that do it with your people, proven on your own data first.',
+     'Driftsrådgivning og AI-agenter. Vi tilrettelægger én arbejdsgang ad gangen og bygger og driver derefter de agenter, der løser den sammen med jeres medarbejdere, bevist på jeres egne data først.', 1),
 ]
 
 errors = []
