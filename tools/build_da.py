@@ -139,7 +139,7 @@ R = [
      '80 stolpesko bestilt, 64 på lager. Del leverancen op eller tilbyd alternativet 41-0095?', 1),
     ('↳ Stock: warehouse 1 · Customer terms: partial delivery allowed', '↳ Lager: lager 1 · Kundevilkår: dellevering tilladt', 1),
     ('<b>3</b> lines · <b>1</b> needs a human · delivery Thu 15 Oct', '<b>3</b> linjer · <b>1</b> kræver en person · levering tor. 15. okt.', 1),
-    ('<span class="approve">Post to ERP</span>', '<span class="approve">Send til ERP</span>', 1),
+    ('<button class="approve" type="button" data-done="Posted ✓" data-note="<b>2</b> lines posted to the ERP · <b>1</b> waiting for your decision · logged">Post to ERP</button>', '<button class="approve" type="button" data-done="Sendt ✓" data-note="<b>2</b> linjer lagt i ERP · <b>1</b> venter på din beslutning · logget">Send til ERP</button>', 1),
     ('Customer service · shared inbox', 'Kundeservice · fælles indbakke', 1),
     ('New email · order #10482', 'Ny mail · ordre #10482', 1),
     ('Topic: delivery + returns', 'Emne: levering + returnering', 1),
@@ -152,7 +152,7 @@ R = [
     ('<span class="req-id">Same queue</span><span class="tag ok">11 drafted</span>', '<span class="req-id">Samme kø</span><span class="tag ok">11 udkast</span>', 1),
     ('11 more delivery-status emails drafted and waiting for a quick review.', '11 mails mere om leveringsstatus har fået et svarudkast og venter på et hurtigt kig.', 1),
     ('Drafted in <b>4 s</b> · in your house style', 'Udkast på <b>4 s</b> · i jeres egen tone', 1),
-    ('<span class="approve">Approve &amp; send</span>', '<span class="approve">Godkend og send</span>', 1),
+    ('<button class="approve" type="button" data-done="Sent ✓" data-note="Reply sent to Anna · logged with its sources">Approve &amp; send</button>', '<button class="approve" type="button" data-done="Sendt ✓" data-note="Svar sendt til Anna · logget med kilder">Godkend og send</button>', 1),
     ('Tender review · harbour bridge', 'Udbudsgennemgang · havnebro', 1),
     ('Tender package (7 files)', 'Udbudsmateriale (7 filer)', 1),
     ('412 pages · read in 6 min', '412 sider · læst på 6 min', 1),
@@ -163,7 +163,7 @@ R = [
     ('As-built BIM model due within 30 days. Conflicts with Appendix 2 (60 days).', 'Som udført-BIM-model skal afleveres inden for 30 dage. Modstrider Bilag 2 (60 dage).', 1),
     ('↳ Contract, p. 12 · Appendix 2, p. 3', '↳ Kontrakt, s. 12 · Bilag 2, s. 3', 1),
     ('<b>143</b> requirements · <b>2</b> need a human', '<b>143</b> krav · <b>2</b> kræver en person', 1),
-    ('<span class="approve">Review &amp; approve</span>', '<span class="approve">Gennemgå og godkend</span>', 1),
+    ('<button class="approve" type="button" data-done="Approved ✓" data-note="List approved and exported · logged">Review &amp; approve</button>', '<button class="approve" type="button" data-done="Godkendt ✓" data-note="Listen er godkendt og eksporteret · logget">Gennemgå og godkend</button>', 1),
     ('Illustrations of our systems · not client data', 'Illustrationer af vores systemer · ikke kundedata', 1),
 
     # trust bar

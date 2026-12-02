@@ -48,11 +48,21 @@ document.addEventListener('keydown', e => { if (e.key === 'Escape') setMenu(fals
     i = (n + tabs.length) % tabs.length;
     tabs.forEach((t, k) => { const on = k === i; t.setAttribute('aria-selected', on); t.tabIndex = on ? 0 : -1; panels[k].hidden = !on;
       const p = t.querySelector('.prog'); p.style.animation = 'none'; void p.offsetWidth; p.style.animation = ''; });
-    build(panels[i]);
+    const p = panels[i], btn = p.querySelector('.approve'), f = p.querySelector('.mock-foot > span');
+    if (btn && btn.classList.contains('done')) { btn.classList.remove('done'); btn.textContent = btn.dataset.orig; btn.removeAttribute('aria-pressed'); f.innerHTML = f.dataset.orig; }
+    build(p);
   };
   const schedule = () => { clearTimeout(timer); if (!stopped && !mock.classList.contains('paused')) timer = setTimeout(() => { show(i + 1); schedule(); }, DUR); };
   const stop = () => { stopped = true; clearTimeout(timer); mock.classList.remove('auto'); };
   tabs.forEach((t, k) => t.addEventListener('click', () => { stop(); show(k); }));
+  // Approve buttons work: the visitor plays the person who approves. Stops the rotation so they can read the result.
+  panels.forEach(p => { const f = p.querySelector('.mock-foot > span'); f.dataset.orig = f.innerHTML; });
+  mock.querySelectorAll('.approve').forEach(btn => { btn.dataset.orig = btn.textContent; btn.addEventListener('click', () => {
+    if (btn.classList.contains('done')) return;
+    stop(); const p = btn.closest('.panel'); p.classList.remove('build');
+    btn.classList.add('done'); btn.textContent = btn.dataset.done; btn.setAttribute('aria-pressed', 'true');
+    const f = p.querySelector('.mock-foot > span'); f.innerHTML = btn.dataset.note; f.setAttribute('role', 'status');
+  }); });
   mock.querySelector('[role=tablist]').addEventListener('keydown', e => {
     const d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
     if (d) { e.preventDefault(); stop(); show(i + d); tabs[i].focus(); }
