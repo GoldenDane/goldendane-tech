@@ -137,7 +137,13 @@ header.nav.scrolled{border-bottom-color:var(--line)}
 @media (max-width:520px){.oline{grid-template-columns:1fr auto;row-gap:4px}.oline .tag{grid-column:2;justify-self:end}.oline .q{grid-row:1;grid-column:2;text-align:right}.oline>span:first-child{grid-row:1/3}}
 .mock-foot{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:13px 18px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
 .mock-foot b{color:var(--ink);font-weight:600}
-.approve{background:var(--ink);color:#fff;border-radius:999px;padding:7px 14px;font-size:12.5px;font-weight:500}
+.approve{background:var(--ink);color:#fff;border:0;border-radius:999px;padding:8px 15px;min-height:34px;font:inherit;font-size:12.5px;font-weight:500;line-height:1.2;cursor:pointer;transition:background .2s,transform .15s var(--ease)}
+.approve:hover{background:#000}
+.approve:active{transform:scale(.97)}
+.approve.done{background:var(--ok);cursor:default}
+.approve.done:hover{background:var(--ok)}
+.mock-foot > span[role=status]{color:var(--ok);font-weight:500}
+.mock-foot > span[role=status] b{color:var(--ok)}
 .illus{font-family:var(--mono);font-size:11px;color:var(--muted);margin-top:12px;text-align:right}
 
 /* trust bar */
