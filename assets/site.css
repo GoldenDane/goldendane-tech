@@ -459,3 +459,6 @@ footer{background:var(--night);color:var(--night-muted);border-top:1px solid var
 
 /* What we do: advise, build, run */
 .pillars{margin-bottom:28px}
+/* Four demo tabs: fit on laptops, 2×2 on phones */
+.mock-tab{padding:8px 9px;font-size:13px}
+@media (max-width:520px){.mock-tabs{display:grid;grid-template-columns:1fr 1fr}.mock-tab{text-align:center}}
