@@ -25,12 +25,8 @@ FAQ = [
      "Et pilotprojekt omfatter én arbejdsgang over fire uger til en fast pris og mod mål, vi aftaler med jer på forhånd. Inden da viser vi jer vores resultat på tre af jeres egne tidligere sager, uden beregning, så I ved, hvad I køber. Vi giver jer prisen efter det første opkald, når vi kender problemets størrelse."),
     ("Hvad sker der med vores data?",
      "Vi underskriver en databehandleraftale, før vi rører noget, holder behandlingen inden for EU, hvor det er muligt, sletter arbejdskopier, når projektet slutter, og bruger aldrig jeres data til at træne modeller for andre kunder."),
-    ("Kan vi ikke bare bruge ChatGPT eller Copilot?",
-     "Jo, ofte, når det gælder én persons enkeltopgaver, og Copilot og ChatGPT kan i dag også læse en indbakke og skrive et svarudkast. Det, de ikke gør, er at køre jeres proces: tjekke hver ordre mod jeres prislister og lager, lægge den ind i jeres ERP og blive målt på jeres egne tidligere sager, før nogen stoler på dem. Vi bygger systemet omkring modellen: koblet på jeres værktøjer, testet på jeres data, dækket af en databehandleraftale og vedligeholdt af os. Hvis en chatassistent er alt, I har brug for, siger vi det i første opkald."),
     ("Skal vi omorganisere virksomheden for at bruge AI?",
      "Nej. I behøver ikke et transformationsprogram over flere år for at få resultater. Vi tilrettelægger én arbejdsgang ad gangen: Vi ser på, hvordan arbejdet reelt foregår, aftaler med jeres team, hvilke trin en AI-agent tager, og hvor et menneske beslutter, og måler resultatet, før vi går videre. Nogle gange er den største gevinst et trin, som ingen har brug for længere."),
-    ("Hvad er et Process X-ray helt præcist?",
-     "En analyse på to uger til fast pris af den aktivitetslog, et af jeres forretningssystemer allerede gemmer. Vi kalder det et X-ray, fordi det viser, hvad der sker inde i en proces, uden at ændre noget. I får et kort over, hvordan sagerne reelt flyder, hvor tiden går tabt, hvem der er overbelastet, og hvilke forbedringer der bedst kan betale sig først. Vi skal kun bruge ét udtræk med fire kolonner: sags-ID, trin, tidsstempel og person eller team. Vi har aldrig brug for adgang til jeres systemer."),
     ("Hvem ejer det, I bygger?",
      "Det gør I. Jeres data, jeres resultater og alt, hvad vi sætter op til jer (regler, instruktioner og konfiguration), tilhører jer. Vores generelle værktøjskasse til at læse dokumenter og måle nøjagtighed forbliver vores, og I kan bruge den, så længe I bruger løsningen. Der er ingen binding."),
     ("Hvorfor skal vi have tillid til jer?",
@@ -89,7 +85,7 @@ HEAD = f"""<html lang="da">
 <script type="application/ld+json">
 {json.dumps(faq, ensure_ascii=False)}
 </script>
-<link rel="stylesheet" href="../assets/site.css?v=20261202d">
+<link rel="stylesheet" href="../assets/site.css?v=20261203a">
 </head>"""
 
 head_start = src.index('<html lang="en">')
@@ -188,18 +184,8 @@ R = [
      '<div class="eyebrow">I tvivl om, hvor I skal starte?</div>\n        <h3>Start med et Process X-ray på to uger.</h3>\n        <p>Vi analyserer ét udtræk fra jeres ERP-, ticket- eller sagssystem og viser, hvor arbejdet faktisk venter, går i ring og hober sig op. Ingen systemadgang, fast pris.</p>\n        <p><a class="link" href="#xray">Sådan virker et X-ray →</a></p>', 1),
 
     # who we help
-    ('<div class="eyebrow">Who we help</div>\n      <h2>For companies whose experts spend their days in documents.</h2>\n      <p class="lede">You don\'t need to be technical, and you don\'t need new software. These are the teams we build for.</p>',
-     '<div class="eyebrow">Hvem vi hjælper</div>\n      <h2>Til virksomheder, hvis fagfolk bruger dagen på dokumenter.</h2>\n      <p class="lede">I behøver ikke være tekniske, og I behøver ikke ny software. Det er de teams, vi bygger løsninger til.</p>', 1),
-    ('<h3>Distributors and wholesalers</h3><p>Orders from email and PDF entered in the ERP. Products matched, exceptions sent to a person.</p>',
-     '<h3>Grossister og distributører</h3><p>Ordrer fra mail og PDF lagt ind i ERP-systemet. Varer matchet, undtagelser sendt til en person.</p>', 1),
-    ('<h3>Construction, installation and engineering</h3><p>Tenders turned into requirement lists and a pricing basis. Change orders tracked to their source.</p>',
-     '<h3>Byggeri, installation og ingeniørarbejde</h3><p>Udbud omsat til kravlister og prisgrundlag. Ændringsordrer sporet tilbage til kilden.</p>', 1),
-    ('<h3>Property owners and facility services</h3><p>Tenant requests sorted and answered in draft. Service contracts turned into a plan for each site.</p>',
-     '<h3>Ejendomsejere og facility services</h3><p>Lejerhenvendelser sorteret og besvaret i udkast. Servicekontrakter omsat til en plan for hver lokation.</p>', 1),
-    ('<h3>Groups built through acquisitions</h3><p>Many companies doing the same admin in different systems. One redesigned workflow they can all use.</p>',
-     '<h3>Koncerner bygget gennem opkøb</h3><p>Mange virksomheder, der laver det samme papirarbejde i forskellige systemer. Én ny arbejdsgang, de alle kan bruge.</p>', 1),
-    ('Don\'t see your team? <a class="link" href="#contact">Tell us which task eats your week</a> and we\'ll say honestly whether we can help.',
-     'Kan I ikke se jeres team? <a class="link" href="#contact">Fortæl os, hvilken opgave der sluger jeres uge</a>, så siger vi ærligt, om vi kan hjælpe.', 1),
+    ('Don\'t see your workflow here? <a class="link" href="#contact">Tell us which task eats your week</a> and we\'ll say honestly whether we can help.',
+     'Kan I ikke se jeres arbejdsgang her? <a class="link" href="#contact">Fortæl os, hvilken opgave der sluger jeres uge</a>, så siger vi ærligt, om vi kan hjælpe.', 1),
 
     # worked example
     ('<div class="eyebrow">A worked example</div>\n      <h2>Mette is a bid manager, not a copy-paste machine.</h2>\n      <p class="lede">Mette works at a 60-person engineering consultancy. A new tender lands every week, and each one runs to hundreds of pages. Here\'s her Monday before and after.</p>',
@@ -228,21 +214,6 @@ R = [
      '<dt>Vi bruger</dt><dd>To uger til en fast pris, aftalt på forhånd. Vi underskriver en databehandleraftale, før I sender noget.</dd>', 1),
     ('<dt>You get</dt><dd>Your real process map, where the time goes, the bottlenecks and the fixes worth making first, with estimated impact, plus a walkthrough with your team.</dd>',
      '<dt>I får</dt><dd>Jeres faktiske proceskort: hvor tiden går, flaskehalsene og de forbedringer, der bedst kan betale sig først, med estimeret effekt, plus en gennemgang med jeres team.</dd>', 1),
-    ('Here\'s what an X-ray found in 4,580 real support tickets from a public dataset:', 'Her er, hvad et X-ray fandt i 4.580 rigtige supportsager fra et offentligt datasæt:', 1),
-    ('<b>Where 40 days of ticket time actually went</b><span>4,580 tickets · 2010–2014</span>', '<b>Hvor 40 dages sagstid reelt gik hen</b><span>4.580 sager · 2010–2014</span>', 1),
-    ('aria-label="Share of all elapsed ticket time"', 'aria-label="Andel af den samlede sagstid"', 1),
-    ('<span>Waiting window after the fix</span>', '<span>Ventevindue efter løsningen</span>', 1),
-    ('<span>Hands-on handling</span>', '<span>Aktiv behandling</span>', 1),
-    ('<span>Queue before pickup</span>', '<span>Kø, før sagen tages</span>', 1),
-    ('<span>Parked in "Wait" status</span>', '<span>Parkeret i status “Wait”</span>', 1),
-    ('<span>Escalated to development</span>', '<span>Eskaleret til udvikling</span>', 1),
-    ('<span class="pct">72%</span>', '<span class="pct">72 %</span>', 1),
-    ('<span class="pct">11%</span>', '<span class="pct">11 %</span>', 1),
-    ('<span class="pct">9%</span>', '<span class="pct">9 %</span>', 1),
-    ('<span class="pct">8%</span>', '<span class="pct">8 %</span>', 1),
-    ('<span class="pct">1%</span>', '<span class="pct">1 %</span>', 1),
-    ('Tickets took 40 days to close but only 6 to fix. Most of the difference was a fixed confirmation window, not work. Public data from an Italian software company\'s IT help desk; findings are associations, not proof of cause.',
-     'Sagerne tog 40 dage at lukke, men kun 6 at løse. Det meste af forskellen var et fast bekræftelsesvindue, ikke arbejde. Offentlige data fra et italiensk softwarefirmas IT-helpdesk; resultaterne viser sammenhænge, ikke årsager.', 1),
     ('<span class="big">18.0</span><h3>days to fix if nobody picks it up within 3 days</h3><p>Tickets picked up within a day were fixed in 1.2 days. The difference was the wait in the queue, not the work.</p>',
      '<span class="big">18,0</span><h3>dage til løsning, hvis ingen tager sagen inden for 3 dage</h3><p>Sager, der blev taget inden for en dag, blev løst på 1,2 dage. Forskellen var ventetiden i køen, ikke arbejdet.</p>', 1),
     ('<span class="big">18.4</span><h3>days to fix after two or more handovers</h3><p>Tickets solved by the first person took 1 day. Every extra handover came with a longer fix.</p>',
@@ -282,14 +253,6 @@ R = [
      '<b role="rowheader">Jeres data</b><span role="cell">Afhænger af, hvilken konto og hvilke indstillinger den enkelte medarbejder tilfældigvis bruger.</span><span role="cell">En underskrevet databehandleraftale, behandling i EU, hvor det er muligt, ingen træning på jeres data, adgangsstyring og fuld logning af, hvem der gjorde hvad.</span>', 1),
     ('<b role="rowheader">When something changes</b><span role="cell">The prompt quietly stops working.</span><span role="cell">We monitor it and fix it. One party is responsible: us.</span>',
      '<b role="rowheader">Når noget ændrer sig</b><span role="cell">Prompten holder stille og roligt op med at virke.</span><span role="cell">Vi overvåger og retter det. Én part har ansvaret: os.</span>', 1),
-    ('<h3>Tested before trusted</h3><p>Every system is evaluated on a labelled sample of your own data, and you see the accuracy before it goes live.</p>',
-     '<h3>Testet, før I stoler på det</h3><p>Hvert system evalueres på en stikprøve af jeres egne data med kendte svar, og I ser nøjagtigheden, før det går i drift.</p>', 1),
-    ('<h3>Sources, always</h3><p>Every extracted value and answer links back to the page, paragraph or record it came from.</p>',
-     '<h3>Altid med kilder</h3><p>Hver udtrukket værdi og hvert svar henviser til den side, det afsnit eller den post, det kommer fra.</p>', 1),
-    ('<h3>People decide</h3><p>AI takes the first pass. Your team approves, corrects and stays accountable, with a full audit trail.</p>',
-     '<h3>Mennesker beslutter</h3><p>AI tager første gennemgang. Jeres team godkender, retter og har stadig ansvaret, og alt bliver logget.</p>', 1),
-    ('<h3>Your data stays yours</h3><p>Data handling agreed in writing before we start. Never used to train models for anyone else.</p>',
-     '<h3>Jeres data forbliver jeres</h3><p>Datahåndteringen aftales skriftligt, før vi starter. Data bruges aldrig til at træne modeller for andre.</p>', 1),
 
     # team
     ('<div class="eyebrow">Who you\'ll work with</div>\n      <h2>No account managers in between.</h2>\n      <p class="lede">GoldenDane was founded by engineers from DTU, the Technical University of Denmark. The people you meet on the first call are the people who advise you, build your system and run it.</p>',
@@ -354,7 +317,7 @@ R = [
     ('<li><a href="#what">What we do</a></li>\n        <li><a href="#services">Use cases</a></li>\n        <li><a href="/process-xray/">Sample Process X-ray</a></li>\n        <li><a href="#how">How we work</a></li>\n        <li><a href="/privacy/">Privacy</a></li>\n        <li><a href="da/" hreflang="da" lang="da">Dansk</a></li>',
      '<li><a href="#what">Det gør vi</a></li>\n        <li><a href="#services">Anvendelser</a></li>\n        <li><a href="/process-xray/" hreflang="en">Eksempel på Process X-ray (engelsk)</a></li>\n        <li><a href="#how">Sådan arbejder vi</a></li>\n        <li><a href="/da/privatliv/">Privatliv</a></li>\n        <li><a href="../" hreflang="en" lang="en">English</a></li>', 1),
     ('<span>No cookies, no tracking on this site.</span>', '<span>Ingen cookies og ingen sporing på dette website.</span>', 1),
-    ('<script src="assets/site.js?v=20261202d"></script>', '<script src="../assets/site.js?v=20261202d"></script>', 1),
+    ('<script src="assets/site.js?v=20261203a"></script>', '<script src="../assets/site.js?v=20261203a"></script>', 1),
     # repositioning (Dec 2026): advise, build, run; use cases; spec-to-quote demo
     ('<li><a href="#what">What we do</a></li>\n        <li><a href="#services">Use cases</a></li>\n        <li><a href="#how">How we work</a></li>\n        <li><a href="#team">Team</a></li>\n        <li><a href="#faq">FAQ</a></li>',
      '<li><a href="#what">Det gør vi</a></li>\n        <li><a href="#services">Anvendelser</a></li>\n        <li><a href="#how">Sådan arbejder vi</a></li>\n        <li><a href="#team">Team</a></li>\n        <li><a href="#faq">Spørgsmål</a></li>', 1),
@@ -410,12 +373,13 @@ R = [
      '      <article class="svc reveal">\n        <div class="svc-k"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="13" rx="2"/><path d="M8 7h8M8 10.5h5M10 16l-1 5 3-2 3 2-1-5"/></svg></i>06 · Dokumentation og compliance</div>\n        <h3>Certifikater og papirer, samlet og tjekket.</h3>\n        <ul>\n          <li><span>Samler datablade, certifikater og erklæringer til hver ordre eller hvert projekt.</span></li>\n          <li><span>Tjekker dem mod kundens krav og markerer, hvad der mangler eller er forældet.</span></li>\n          <li><span>Samler dokumentationspakken, som en person skriver under på.</span></li>\n        </ul>\n        <p class="for"><b>Til</b> producenter, byggeri og installationsvirksomheder.</p>\n      </article>\n', 1),
     ('    <div class="section-head">\n      <div class="eyebrow">Where agents help</div>\n      <h2>Agents take the first pass. Your team keeps the final say.</h2>\n      <p class="lede">These are the workflows we focus on. In each one, the agents work inside the systems you already use, flag anything they aren\'t sure about, and link every answer to where it came from.</p>\n    </div>\n',
      '    <div class="section-head">\n      <div class="eyebrow">Her hjælper agenterne</div>\n      <h2>Agenterne tager første gennemgang. Jeres team har stadig det sidste ord.</h2>\n      <p class="lede">Det er de arbejdsgange, vi fokuserer på. I hver af dem arbejder agenterne i de systemer, I allerede bruger, markerer alt, de er i tvivl om, og viser, hvor hvert svar kommer fra.</p>\n    </div>\n', 1),
-    ('<h3>Manufacturers that quote</h3><p>Specifications and RFQs matched to your range across brands, and a draft quote for your engineer to approve.</p>',
-     '<h3>Producenter, der giver tilbud</h3><p>Specifikationer og forespørgsler matchet med jeres sortiment på tværs af brands og et tilbudsudkast, som jeres ingeniør godkender.</p>', 1),
-    ('<h3>Engineering and IT consultancies</h3><p>Bids drafted from your own references and past projects, with every tender requirement tracked to an answer.</p>',
-     '<h3>Rådgivende ingeniør- og IT-virksomheder</h3><p>Tilbud skrevet ud fra jeres egne referencer og tidligere projekter, med hvert krav i udbuddet sporet til et svar.</p>', 1),
     ('Operations consulting and AI agents. We redesign one workflow at a time, then build and run the agents that do it with your people, proven on your own data first.',
      'Driftsrådgivning og AI-agenter. Vi tilrettelægger én arbejdsgang ad gangen og bygger og driver derefter de agenter, der løser den sammen med jeres medarbejdere, bevist på jeres egne data først.', 1),
+    # trimmed X-ray section (Dec 2026)
+    ("Here's what an X-ray found in 4,580 real support tickets from a public dataset. Tickets took 40 days to close but only 6 to fix, and three patterns stood out:",
+     'Her er, hvad et X-ray fandt i 4.580 rigtige supportsager fra et offentligt datasæt. Sagerne tog 40 dage at lukke, men kun 6 at løse, og tre mønstre skilte sig ud:', 1),
+    ('<p class="xnote">Public data from an Italian software company\'s IT help desk. Findings are associations, not proof of cause.</p>',
+     '<p class="xnote">Offentlige data fra et italiensk softwarefirmas IT-helpdesk. Resultaterne viser sammenhænge, ikke årsager.</p>', 1),
 ]
 
 errors = []

@@ -468,3 +468,7 @@ footer{background:var(--night);color:var(--night-muted);border-top:1px solid var
 .approve.next-ex::after{content:" →"}
 .approve.next-ex:hover{background:var(--paper)}
 .approve[hidden]{display:none}
+/* X-ray findings in one row */
+.findings-row{grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:12px}
+.findings-row .finding{grid-template-columns:1fr;align-content:start}
+@media (max-width:900px){.findings-row{grid-template-columns:1fr}.findings-row .finding{grid-template-columns:auto 1fr}}
