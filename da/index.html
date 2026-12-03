@@ -34,7 +34,7 @@
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Vi er ikke en AI-virksomhed. Er det her for os?", "acceptedAnswer": {"@type": "Answer", "text": "Ja, det er netop dem, det er til. I behøver ikke data scientists eller ny software. Hvis jeres team gentager de samme ordrer, mails, dokumenter eller procesopgaver hver uge, kan vi som regel sige i ét opkald på 30 minutter, om det kan betale sig at automatisere."}}, {"@type": "Question", "name": "Bygger I kun, eller rådgiver I også?", "acceptedAnswer": {"@type": "Answer", "text": "Begge dele. I kan starte med rådgivning: et Process X-ray eller en gennemgang af en arbejdsgang, der viser, hvor AI passer ind, og hvad det er værd. Eller I kan komme med en arbejdsgang, I allerede vil have automatiseret. Uanset hvad bliver vi med gennem udviklingen og driver det, vi leverer, så vores råd bliver testet mod virkeligheden."}}, {"@type": "Question", "name": "Hvad sker der i det første opkald?", "acceptedAnswer": {"@type": "Answer", "text": "I viser os én arbejdsgang, der tager tid fra jeres team. Vi stiller nogle spørgsmål om mængder, systemer og data og siger ærligt, om AI kan hjælpe, og hvordan et pilotprojekt ville se ud. Ingen slides og ingen forpligtelser."}}, {"@type": "Question", "name": "Hvad koster et pilotprojekt?", "acceptedAnswer": {"@type": "Answer", "text": "Et pilotprojekt omfatter én arbejdsgang over fire uger til en fast pris og mod mål, vi aftaler med jer på forhånd. Inden da viser vi jer vores resultat på tre af jeres egne tidligere sager, uden beregning, så I ved, hvad I køber. Vi giver jer prisen efter det første opkald, når vi kender problemets størrelse."}}, {"@type": "Question", "name": "Hvad sker der med vores data?", "acceptedAnswer": {"@type": "Answer", "text": "Vi underskriver en databehandleraftale, før vi rører noget, holder behandlingen inden for EU, hvor det er muligt, sletter arbejdskopier, når projektet slutter, og bruger aldrig jeres data til at træne modeller for andre kunder."}}, {"@type": "Question", "name": "Skal vi omorganisere virksomheden for at bruge AI?", "acceptedAnswer": {"@type": "Answer", "text": "Nej. I behøver ikke et transformationsprogram over flere år for at få resultater. Vi tilrettelægger én arbejdsgang ad gangen: Vi ser på, hvordan arbejdet reelt foregår, aftaler med jeres team, hvilke trin en AI-agent tager, og hvor et menneske beslutter, og måler resultatet, før vi går videre. Nogle gange er den største gevinst et trin, som ingen har brug for længere."}}, {"@type": "Question", "name": "Hvem ejer det, I bygger?", "acceptedAnswer": {"@type": "Answer", "text": "Det gør I. Jeres data, jeres resultater og alt, hvad vi sætter op til jer (regler, instruktioner og konfiguration), tilhører jer. Vores generelle værktøjskasse til at læse dokumenter og måle nøjagtighed forbliver vores, og I kan bruge den, så længe I bruger løsningen. Der er ingen binding."}}, {"@type": "Question", "name": "Hvorfor skal vi have tillid til jer?", "acceptedAnswer": {"@type": "Answer", "text": "Fordi I ikke behøver at tage noget på tro. Vi beviser det på jeres egne dokumenter, før I betaler noget, måler hvert pilotprojekt mod mål, vi aftaler med jer, og har alt på skrift i en aftale. I arbejder direkte med de ingeniører, der bygger jeres system, og I kan tjekke vores registrering på virk.dk."}}]}
 </script>
-<link rel="stylesheet" href="../assets/site.css?v=20261203a">
+<link rel="stylesheet" href="../assets/site.css?v=20261203b">
 </head>
 <body>
 <a class="skip" href="#main">Spring til indhold</a>
@@ -64,7 +64,7 @@
 <section class="hero" aria-labelledby="hero-h">
   <div class="wrap hero-grid">
     <div class="hero-copy">
-      <div class="eyebrow">Driftsrådgivning og AI-agenter · København</div>
+      <div class="eyebrow">Driftsrådgivning og AI-agenter <span class="nw">· København</span></div>
       <h1 id="hero-h">Vi automatiserer det papirarbejde, jeres team stadig laver <em>i hånden.</em></h1>
       <p class="lede">Tilbud, der bygges ud fra specifikationer, én position ad gangen. Ordrer, der tastes ind i ERP-systemet. Udbud, der læses linje for linje. Vi hjælper jer med at tilrettelægge arbejdet på ny og bygger og driver derefter de AI-agenter, der tager første gennemgang, mens jeres medarbejdere godkender hvert resultat.</p>
       <div class="cta-row">
@@ -348,7 +348,7 @@
       <div class="proof-side reveal">
         <h3>Se det på jeres egne dokumenter</h3>
         <p>Send os tre tidligere udbud, specifikationer eller forespørgsler sammen med de svar, I sendte. Under en fortrolighedsaftale og en databehandleraftale viser vi jer side om side, hvad vores agent ville have skrevet, før I forpligter jer til noget.</p>
-        <a class="btn btn-primary" href="#contact">Bed om en test <span class="arr" aria-hidden="true">→</span></a>
+        <a class="btn btn-primary" href="#contact" data-prefill="Vi vil gerne have en test på tre af vores tidligere sager. Dokumenterne er: ">Bed om en test <span class="arr" aria-hidden="true">→</span></a>
       </div>
     </div>
     <p class="proof-note">Vores egen test på offentlige data, ikke et kundeprojekt. I drift tjekker og godkender jeres kalkulatør hver linje, før noget bliver sendt.</p>
@@ -552,10 +552,10 @@
     <form class="form" id="contactForm" novalidate>
       <h3>Bed om en gennemgang af en arbejdsgang</h3>
       <div class="two-f">
-        <div class="field"><label for="f-name">Dit navn</label><input id="f-name" name="name" autocomplete="name" required></div>
-        <div class="field"><label for="f-company">Virksomhed</label><input id="f-company" name="company" autocomplete="organization" required></div>
+        <div class="field"><label for="f-name">Dit navn</label><input id="f-name" name="name" autocomplete="name" required aria-describedby="e-name"><span class="err" id="e-name" hidden>Skriv venligst dit navn.</span></div>
+        <div class="field"><label for="f-company">Virksomhed</label><input id="f-company" name="company" autocomplete="organization" required aria-describedby="e-company"><span class="err" id="e-company" hidden>Skriv venligst virksomhedens navn.</span></div>
       </div>
-      <div class="field"><label for="f-msg">Hvilken opgave tager tid fra jeres team?</label><textarea id="f-msg" name="msg" placeholder="F.eks.: Vi får 150 ordrer om ugen på mail og taster dem ind i vores ERP i hånden." required></textarea></div>
+      <div class="field"><label for="f-msg">Hvilken opgave tager tid fra jeres team?</label><textarea id="f-msg" name="msg" placeholder="F.eks.: Vi får 150 ordrer om ugen på mail og taster dem ind i vores ERP i hånden." required aria-describedby="e-msg"></textarea><span class="err" id="e-msg" hidden>Fortæl os kort om opgaven med en sætning eller to.</span></div>
       <button class="btn btn-primary" type="submit">Send forespørgsel <span class="arr" aria-hidden="true">→</span></button>
       <p class="fine">Knappen åbner en udfyldt mail til hello@goldenda.com i dit eget mailprogram. Se vores <a href="/da/privatliv/">privatlivspolitik</a>.</p>
       <p class="fine sent" id="formSent" role="status" hidden>Dit mailprogram skulle nu åbne med beskeden klar til at sende. Hvis intet åbnede, så kopiér din besked og send den til <b>hello@goldenda.com</b>. Vi svarer inden for én arbejdsdag.</p>
@@ -591,6 +591,7 @@
         <li><a href="#services">Anvendelser</a></li>
         <li><a href="/process-xray/" hreflang="en">Eksempel på Process X-ray (engelsk)</a></li>
         <li><a href="#how">Sådan arbejder vi</a></li>
+        <li><a href="#contact">Kontakt</a></li>
         <li><a href="/da/privatliv/">Privatliv</a></li>
         <li><a href="../" hreflang="en" lang="en">English</a></li>
       </ul>
@@ -602,6 +603,6 @@
   </div>
 </footer>
 
-<script src="../assets/site.js?v=20261203a"></script>
+<script src="../assets/site.js?v=20261203b"></script>
 </body>
 </html>

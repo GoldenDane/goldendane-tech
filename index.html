@@ -33,7 +33,7 @@
 <script type="application/ld+json">
 {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "We're not an AI company. Is this for us?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, that's exactly who it's for. You don't need data scientists or new software. If your team repeats the same orders, emails, documents or process work every week, we can usually tell in one 30-minute call whether it's worth automating."}}, {"@type": "Question", "name": "Do you only build, or do you also advise?", "acceptedAnswer": {"@type": "Answer", "text": "Both. You can start with advice: a Process X-ray or a workflow review that shows where AI fits and what it's worth. Or you can come with a workflow you already want automated. Either way, we stay on through the build and run what we deliver, so our advice is tested against reality."}}, {"@type": "Question", "name": "What happens on the first call?", "acceptedAnswer": {"@type": "Answer", "text": "You walk us through one workflow that takes up your team's time. We ask a few questions about volume, systems and data, and tell you honestly whether AI can help and what a pilot would look like. No slides and no obligation."}}, {"@type": "Question", "name": "What does a pilot cost?", "acceptedAnswer": {"@type": "Answer", "text": "A pilot covers one workflow over four weeks, at a fixed price and against targets we agree with you up front. Before that, we show you our result on three of your own past cases, at no cost, so you know what you are buying. We give you the price after the first call, once we know the size of the problem."}}, {"@type": "Question", "name": "What happens to our data?", "acceptedAnswer": {"@type": "Answer", "text": "We sign a data processing agreement before we touch anything, keep processing inside the EU where possible, delete working copies when the project ends, and never use your data to train models for other clients."}}, {"@type": "Question", "name": "Do we have to reorganise the company to use AI?", "acceptedAnswer": {"@type": "Answer", "text": "No. You don't need a multi-year transformation programme to get results. We redesign one workflow at a time: we look at how the work really runs, agree with your team which steps an AI agent takes and where a person decides, and measure the result before going further. Sometimes the biggest gain is a step nobody needs any more."}}, {"@type": "Question", "name": "Who owns what you build?", "acceptedAnswer": {"@type": "Answer", "text": "You do. Your data, your outputs and everything we set up for you (the rules, instructions and configuration) belong to you. Our general toolkit for reading documents and measuring accuracy stays ours, and you can use it for as long as you use the solution. There is no lock-in."}}, {"@type": "Question", "name": "Why should we trust you with this?", "acceptedAnswer": {"@type": "Answer", "text": "Because you don't have to take anything on trust. We prove it on your own documents before you pay anything, measure every pilot against targets we agree with you, and put everything in a written agreement. You work directly with the engineers who build your system, and you can verify our company registration on virk.dk."}}]}
 </script>
-<link rel="stylesheet" href="assets/site.css?v=20261203a">
+<link rel="stylesheet" href="assets/site.css?v=20261203b">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -63,7 +63,7 @@
 <section class="hero" aria-labelledby="hero-h">
   <div class="wrap hero-grid">
     <div class="hero-copy">
-      <div class="eyebrow">Operations consulting and AI agents · Copenhagen</div>
+      <div class="eyebrow">Operations consulting and AI agents <span class="nw">· Copenhagen</span></div>
       <h1 id="hero-h">We automate the admin your team still does <em>by hand.</em></h1>
       <p class="lede">Quotes built from specifications, one position at a time. Orders typed into the ERP. Tenders read line by line. We help you redesign that work, then build and run the AI agents that take the first pass, with your people approving every result.</p>
       <div class="cta-row">
@@ -347,7 +347,7 @@
       <div class="proof-side reveal">
         <h3>See it on your own documents</h3>
         <p>Send us three past tenders, specifications or RFQs, with the answers you sent. Under an NDA and a data processing agreement, we show you side by side what our agent would have drafted, before you commit to anything.</p>
-        <a class="btn btn-primary" href="#contact">Request a proof <span class="arr" aria-hidden="true">→</span></a>
+        <a class="btn btn-primary" href="#contact" data-prefill="We'd like a proof on three of our past cases. The documents are: ">Request a proof <span class="arr" aria-hidden="true">→</span></a>
       </div>
     </div>
     <p class="proof-note">Our own test on public data, not a client project. In live use, your estimator checks and approves every line before anything is sent.</p>
@@ -551,10 +551,10 @@
     <form class="form" id="contactForm" novalidate>
       <h3>Request a workflow review</h3>
       <div class="two-f">
-        <div class="field"><label for="f-name">Your name</label><input id="f-name" name="name" autocomplete="name" required></div>
-        <div class="field"><label for="f-company">Company</label><input id="f-company" name="company" autocomplete="organization" required></div>
+        <div class="field"><label for="f-name">Your name</label><input id="f-name" name="name" autocomplete="name" required aria-describedby="e-name"><span class="err" id="e-name" hidden>Please add your name.</span></div>
+        <div class="field"><label for="f-company">Company</label><input id="f-company" name="company" autocomplete="organization" required aria-describedby="e-company"><span class="err" id="e-company" hidden>Please add your company.</span></div>
       </div>
-      <div class="field"><label for="f-msg">Which task takes up your team's time?</label><textarea id="f-msg" name="msg" placeholder="e.g. We get 150 orders a week by email and type them into our ERP by hand." required></textarea></div>
+      <div class="field"><label for="f-msg">Which task takes up your team's time?</label><textarea id="f-msg" name="msg" placeholder="e.g. We get 150 orders a week by email and type them into our ERP by hand." required aria-describedby="e-msg"></textarea><span class="err" id="e-msg" hidden>Please tell us about the task in a sentence or two.</span></div>
       <button class="btn btn-primary" type="submit">Send request <span class="arr" aria-hidden="true">→</span></button>
       <p class="fine">This opens a pre-filled email to hello@goldenda.com from your own mail app. See our <a href="/privacy/">privacy notice</a>.</p>
       <p class="fine sent" id="formSent" role="status" hidden>Your mail app should open with the message ready to send. If nothing opened, copy your note and email it to <b>hello@goldenda.com</b>. We reply within one working day.</p>
@@ -590,6 +590,7 @@
         <li><a href="#services">Use cases</a></li>
         <li><a href="/process-xray/">Sample Process X-ray</a></li>
         <li><a href="#how">How we work</a></li>
+        <li><a href="#contact">Contact</a></li>
         <li><a href="/privacy/">Privacy</a></li>
         <li><a href="da/" hreflang="da" lang="da">Dansk</a></li>
       </ul>
@@ -601,6 +602,6 @@
   </div>
 </footer>
 
-<script src="assets/site.js?v=20261203a"></script>
+<script src="assets/site.js?v=20261203b"></script>
 </body>
 </html>

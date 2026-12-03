@@ -85,7 +85,7 @@ HEAD = f"""<html lang="da">
 <script type="application/ld+json">
 {json.dumps(faq, ensure_ascii=False)}
 </script>
-<link rel="stylesheet" href="../assets/site.css?v=20261203a">
+<link rel="stylesheet" href="../assets/site.css?v=20261203b">
 </head>"""
 
 head_start = src.index('<html lang="en">')
@@ -177,7 +177,11 @@ R = [
     ('<dd>contingency items found alongside them</dd>', '<dd>optionsposter fundet ved siden af</dd>', 1),
     ('<h3>See it on your own documents</h3>\n        <p>Send us three past tenders, specifications or RFQs, with the answers you sent. Under an NDA and a data processing agreement, we show you side by side what our agent would have drafted, before you commit to anything.</p>',
      '<h3>Se det på jeres egne dokumenter</h3>\n        <p>Send os tre tidligere udbud, specifikationer eller forespørgsler sammen med de svar, I sendte. Under en fortrolighedsaftale og en databehandleraftale viser vi jer side om side, hvad vores agent ville have skrevet, før I forpligter jer til noget.</p>', 1),
-    ('Request a proof <span class="arr"', 'Bed om en test <span class="arr"', 1),
+    ('data-prefill="We\'d like a proof on three of our past cases. The documents are: ">Request a proof <span class="arr"',
+     'data-prefill="Vi vil gerne have en test på tre af vores tidligere sager. Dokumenterne er: ">Bed om en test <span class="arr"', 1),
+    ('>Please add your name.</span>', '>Skriv venligst dit navn.</span>', 1),
+    ('>Please add your company.</span>', '>Skriv venligst virksomhedens navn.</span>', 1),
+    ('>Please tell us about the task in a sentence or two.</span>', '>Fortæl os kort om opgaven med en sætning eller to.</span>', 1),
     ('Our own test on public data, not a client project. In live use, your estimator checks and approves every line before anything is sent.',
      'Vores egen test på offentlige data, ikke et kundeprojekt. I drift tjekker og godkender jeres kalkulatør hver linje, før noget bliver sendt.', 1),
     ('<div class="eyebrow">Not sure where to start?</div>\n        <h3>Begin with a two-week Process X-ray.</h3>\n        <p>We analyse one export from your ERP, ticketing or case system and show you where work really waits, loops and piles up. No system access, fixed price.</p>\n        <p><a class="link" href="#xray">How the X-ray works →</a></p>',
@@ -314,15 +318,15 @@ R = [
     ('<h4>Company</h4>', '<h4>Virksomhed</h4>', 1),
     ('<li>Stengårds Allé 78<br>2800 Kongens Lyngby, Denmark</li>', '<li>Stengårds Allé 78<br>2800 Kongens Lyngby</li>', 1),
     ('<h4>Explore</h4>', '<h4>Mere</h4>', 1),
-    ('<li><a href="#what">What we do</a></li>\n        <li><a href="#services">Use cases</a></li>\n        <li><a href="/process-xray/">Sample Process X-ray</a></li>\n        <li><a href="#how">How we work</a></li>\n        <li><a href="/privacy/">Privacy</a></li>\n        <li><a href="da/" hreflang="da" lang="da">Dansk</a></li>',
-     '<li><a href="#what">Det gør vi</a></li>\n        <li><a href="#services">Anvendelser</a></li>\n        <li><a href="/process-xray/" hreflang="en">Eksempel på Process X-ray (engelsk)</a></li>\n        <li><a href="#how">Sådan arbejder vi</a></li>\n        <li><a href="/da/privatliv/">Privatliv</a></li>\n        <li><a href="../" hreflang="en" lang="en">English</a></li>', 1),
+    ('<li><a href="#what">What we do</a></li>\n        <li><a href="#services">Use cases</a></li>\n        <li><a href="/process-xray/">Sample Process X-ray</a></li>\n        <li><a href="#how">How we work</a></li>\n        <li><a href="#contact">Contact</a></li>\n        <li><a href="/privacy/">Privacy</a></li>\n        <li><a href="da/" hreflang="da" lang="da">Dansk</a></li>',
+     '<li><a href="#what">Det gør vi</a></li>\n        <li><a href="#services">Anvendelser</a></li>\n        <li><a href="/process-xray/" hreflang="en">Eksempel på Process X-ray (engelsk)</a></li>\n        <li><a href="#how">Sådan arbejder vi</a></li>\n        <li><a href="#contact">Kontakt</a></li>\n        <li><a href="/da/privatliv/">Privatliv</a></li>\n        <li><a href="../" hreflang="en" lang="en">English</a></li>', 1),
     ('<span>No cookies, no tracking on this site.</span>', '<span>Ingen cookies og ingen sporing på dette website.</span>', 1),
-    ('<script src="assets/site.js?v=20261203a"></script>', '<script src="../assets/site.js?v=20261203a"></script>', 1),
+    ('<script src="assets/site.js?v=20261203b"></script>', '<script src="../assets/site.js?v=20261203b"></script>', 1),
     # repositioning (Dec 2026): advise, build, run; use cases; spec-to-quote demo
     ('<li><a href="#what">What we do</a></li>\n        <li><a href="#services">Use cases</a></li>\n        <li><a href="#how">How we work</a></li>\n        <li><a href="#team">Team</a></li>\n        <li><a href="#faq">FAQ</a></li>',
      '<li><a href="#what">Det gør vi</a></li>\n        <li><a href="#services">Anvendelser</a></li>\n        <li><a href="#how">Sådan arbejder vi</a></li>\n        <li><a href="#team">Team</a></li>\n        <li><a href="#faq">Spørgsmål</a></li>', 1),
-    ('<div class="eyebrow">Operations consulting and AI agents · Copenhagen</div>',
-     '<div class="eyebrow">Driftsrådgivning og AI-agenter · København</div>', 1),
+    ('<div class="eyebrow">Operations consulting and AI agents <span class="nw">· Copenhagen</span></div>',
+     '<div class="eyebrow">Driftsrådgivning og AI-agenter <span class="nw">· København</span></div>', 1),
     ('Quotes built from specifications, one position at a time. Orders typed into the ERP. Tenders read line by line. We help you redesign that work, then build and run the AI agents that take the first pass, with your people approving every result.',
      'Tilbud, der bygges ud fra specifikationer, én position ad gangen. Ordrer, der tastes ind i ERP-systemet. Udbud, der læses linje for linje. Vi hjælper jer med at tilrettelægge arbejdet på ny og bygger og driver derefter de AI-agenter, der tager første gennemgang, mens jeres medarbejdere godkender hvert resultat.', 1),
     ('You talk directly to <b>Soheil and Vadim</b>, the DTU engineers who redesign the work with you, build the agents and run them.',

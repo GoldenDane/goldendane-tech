@@ -20,9 +20,9 @@ window.addEventListener('scroll', onScroll, {passive:true}); onScroll();
 const links = [...document.querySelectorAll('.nav-links a')];
 if ('IntersectionObserver' in window) {
   const spy = new IntersectionObserver(es => es.forEach(e => {
-    if (e.isIntersecting) links.forEach(l => l.classList.toggle('active', l.getAttribute('href') === '#' + e.target.id));
+    if (e.isIntersecting) links.forEach(l => l.classList.toggle('active', !!e.target.id && l.getAttribute('href') === '#' + e.target.id));
   }), {rootMargin:'-45% 0px -50% 0px'});
-  links.forEach(l => { const s = document.querySelector(l.getAttribute('href')); if (s) spy.observe(s); });
+  document.querySelectorAll('main section[id], main > section.hero').forEach(s => spy.observe(s));
 }
 
 // Mobile menu
@@ -30,7 +30,10 @@ const menuBtn = document.querySelector('.menu-btn'), mainNav = document.getEleme
 const setMenu = open => { mainNav.classList.toggle('open', open); menuBtn.setAttribute('aria-expanded', open); menuBtn.setAttribute('aria-label', open ? T.close : T.open); };
 menuBtn.addEventListener('click', () => setMenu(menuBtn.getAttribute('aria-expanded') !== 'true'));
 mainNav.addEventListener('click', e => { if (e.target.closest('a')) setMenu(false); });
-document.addEventListener('keydown', e => { if (e.key === 'Escape') setMenu(false); });
+const menuOpen = () => menuBtn.getAttribute('aria-expanded') === 'true';
+document.addEventListener('keydown', e => { if (e.key === 'Escape' && menuOpen()) { setMenu(false); menuBtn.focus(); } });
+document.addEventListener('click', e => { if (menuOpen() && !e.target.closest('.main-nav, .menu-btn')) setMenu(false); });
+matchMedia('(min-width: 901px)').addEventListener('change', e => { if (e.matches) setMenu(false); });
 
 // Hero mock: tabs that rotate on their own until the visitor interacts
 (() => {
@@ -93,16 +96,27 @@ document.addEventListener('keydown', e => { if (e.key === 'Escape') setMenu(fals
 document.getElementById('copyEmail').addEventListener('click', e => {
   const b = e.currentTarget;
   const done = () => { b.textContent = T.copied; setTimeout(() => b.textContent = T.copy, 1600); };
-  try { navigator.clipboard.writeText(EMAIL).then(done, () => { b.textContent = EMAIL; }); } catch (_) { b.textContent = EMAIL; }
+  const show = () => { b.textContent = EMAIL; setTimeout(() => b.textContent = T.copy, 4000); };
+  try { navigator.clipboard.writeText(EMAIL).then(done, show); } catch (_) { show(); }
 });
-document.querySelectorAll('[data-topic]').forEach(a => a.addEventListener('click', () => {
-  const m = document.getElementById('f-msg'); if (!m.value) m.value = T.topic(a.dataset.topic);
+document.querySelectorAll('[data-topic], [data-prefill]').forEach(a => a.addEventListener('click', e => {
+  const m = document.getElementById('f-msg');
+  if (!m.value.trim()) m.value = a.dataset.prefill || T.topic(a.dataset.topic);
+  clearErr(m);
+  e.preventDefault();
+  history.replaceState(null, '', '#contact');
+  document.getElementById('contactForm').scrollIntoView({behavior: reduce ? 'auto' : 'smooth', block: 'center'});
+  m.focus({preventScroll: true}); m.setSelectionRange(m.value.length, m.value.length);
 }));
+function clearErr(el) { el.removeAttribute('aria-invalid'); const m = document.getElementById(el.getAttribute('aria-describedby')); if (m) m.hidden = true; }
+['f-name','f-company','f-msg'].forEach(id => { const el = document.getElementById(id); el.addEventListener('input', () => { if (el.value.trim()) clearErr(el); }); });
 document.getElementById('contactForm').addEventListener('submit', e => {
   e.preventDefault();
   const f = e.currentTarget, v = k => f.elements[k].value.trim();
-  const missing = ['name','company','msg'].find(k => !v(k));
-  if (missing) { f.elements[missing].focus(); f.elements[missing].style.borderColor = 'var(--gold-bright)'; return; }
+  const missing = ['name','company','msg'].filter(k => !v(k));
+  ['name','company','msg'].forEach(k => { const el = f.elements[k], bad = missing.includes(k);
+    if (bad) { el.setAttribute('aria-invalid', 'true'); document.getElementById(el.getAttribute('aria-describedby')).hidden = false; } else clearErr(el); });
+  if (missing.length) { f.elements[missing[0]].focus(); return; }
   const subject = T.subject + v('company');
   const body = v('msg') + '\n\n' + v('name') + '\n' + v('company');
   location.href = 'mailto:' + EMAIL + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);

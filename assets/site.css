@@ -472,3 +472,29 @@ footer{background:var(--night);color:var(--night-muted);border-top:1px solid var
 .findings-row{grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:12px}
 .findings-row .finding{grid-template-columns:1fr;align-content:start}
 @media (max-width:900px){.findings-row{grid-template-columns:1fr}.findings-row .finding{grid-template-columns:auto 1fr}}
+
+/* UX polish (Dec 2026) */
+.nw{white-space:nowrap}
+/* Stage cards: the "you get" box sits on the bottom edge, so outcomes line up across a row */
+.stage{display:flex;flex-direction:column}
+.stage .out{margin-top:auto}
+/* Use-case cards: kicker, title, list and audience line up across each row */
+@supports (grid-template-rows:subgrid){
+  .svc{grid-row:span 4;grid-template-rows:subgrid;row-gap:16px}
+  .svc .for{align-self:end}
+  .svc ul{align-content:start}
+}
+/* Tablets: two use-case cards per row instead of one very wide card */
+@media (min-width:640px) and (max-width:980px){.svc-grid{grid-template-columns:1fr 1fr}.svc{padding:26px}}
+/* Worked example: keep "~14 hours" on one line on phones */
+.day-total strong{white-space:nowrap}
+/* Footer: the divider lines up with the content, links are easier to tap */
+.foot-bottom{border-top:0;position:relative}
+.foot-bottom::before{content:"";position:absolute;top:0;left:24px;right:24px;border-top:1px solid var(--night-line)}
+@media (max-width:600px){.foot-bottom::before{left:16px;right:16px}}
+.foot ul a{display:inline-block;padding-block:2px}
+@media (max-width:760px){.foot{grid-template-columns:1fr 1fr;gap:28px 20px}.foot>div:first-child{grid-column:1/-1}}
+/* Contact form: inline errors */
+.field .err{font-size:13.5px;color:var(--gold-bright)}
+.field .err::before{content:"! ";font-weight:600}
+.field [aria-invalid="true"]{border-color:var(--gold-bright)}
