@@ -369,7 +369,7 @@ footer{background:var(--night);color:var(--night-muted);border-top:1px solid var
 
 /* reveal */
 .reveal{transition:opacity .7s var(--ease),transform .7s var(--ease)}
-.js .reveal.pending{opacity:0;transform:translateY(16px)}
+
 @media (max-width:760px){
   html[lang="da"] .vs-row>span:nth-child(2)::before{content:"Chatassistent: "}
 }
@@ -465,10 +465,87 @@ footer{background:var(--night);color:var(--night-muted);border-top:1px solid var
 /* Demo: the step after approving */
 .approve.next-ex,.panel.build .approve.next-ex{background:var(--surface);color:var(--ink);box-shadow:inset 0 0 0 1px var(--line-2);animation:next-in .3s var(--ease) both}
 @keyframes next-in{from{opacity:0;transform:translateY(3px)}to{opacity:1;transform:none}}
-.approve.next-ex::after{content:" →"}
 .approve.next-ex:hover{background:var(--paper)}
 .approve[hidden]{display:none}
 /* X-ray findings in one row */
 .findings-row{grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:12px}
 .findings-row .finding{grid-template-columns:1fr;align-content:start}
 @media (max-width:900px){.findings-row{grid-template-columns:1fr}.findings-row .finding{grid-template-columns:auto 1fr}}
+
+/* ============================================================
+   Identity layer (Dec 2026). One idea, used with discipline:
+   the gold square from the logo marks the part GoldenDane takes over.
+   It ends the headline, leads each section, marks agent work in lists
+   and sits in the primary button. Everything else stays quiet:
+   sentence-case labels, small radii, no decorative motion.
+   ============================================================ */
+:root{--r:10px;--r-s:4px}
+::selection{background:var(--gold-wash);color:var(--ink)}
+
+/* Headlines: lighter display cut, the square as the full stop */
+h1{font-weight:400;letter-spacing:-.028em}
+h2{font-weight:450;letter-spacing:-.02em}
+.stop{display:inline-block;width:.15em;height:.15em;margin-left:.05em;background:var(--gold);color:transparent;overflow:hidden;vertical-align:baseline;border-radius:.012em}
+
+/* Section labels: sentence case, led by the square */
+.eyebrow{display:flex;align-items:center;gap:10px;font-family:var(--sans);font-size:15px;font-weight:500;letter-spacing:0;text-transform:none;color:var(--ink-2)}
+.eyebrow::before{content:"";flex:none;width:8px;height:8px;background:var(--gold);border-radius:1px}
+.story .eyebrow,.contact .eyebrow,.wide.xray .eyebrow{color:var(--night-text)}
+.story .eyebrow::before,.contact .eyebrow::before,.wide.xray .eyebrow::before{background:var(--gold-bright)}
+
+/* Buttons: squared like the mark; the square replaces the arrow */
+.btn{border-radius:var(--r-s)}
+.btn .arr{font-size:0;width:7px;height:7px;background:var(--gold-bright);border-radius:1px;flex:none}
+.form .btn-primary .arr,.proof-side .btn-primary .arr{background:var(--ink)}
+.lang,.menu-btn,.copy,.approve,.when{border-radius:var(--r-s)}
+.tag{border-radius:3px}
+.field input,.field textarea{border-radius:var(--r-s)}
+
+/* Containers: one smaller radius, hierarchy by size not by curve */
+.mock,.svc,.wide,.xcard,.process,.vs,.person,.form,.ho-col,.day,.proof-side,.finding,.xfacts,.proof-stats{border-radius:var(--r)}
+.mock-tab{border-radius:var(--r-s)}
+.req,.olines{border-radius:6px}
+
+/* Small labels: sentence case sans, mono kept for real data only */
+.svc-k,.ho-tag,.day-label,.vs-head>span,.xfacts dt,.founding b,.foot h4{font-family:var(--sans);text-transform:none;letter-spacing:0}
+.ho-tag{font-size:15px;font-weight:600}
+.day-label{font-size:14px;font-weight:500}
+.vs-head>span{font-size:14px;font-weight:600}
+.xfacts dt{font-size:15px;font-weight:600}
+.founding b{font-size:14.5px;font-weight:600}
+.foot h4{font-size:14px;font-weight:600}
+.role{font-family:var(--sans);font-size:14.5px;font-weight:500;letter-spacing:0}
+
+/* Trust bar without stock icons */
+.t-item{grid-template-columns:1fr;gap:4px}
+
+/* Use cases: a capability index instead of a card grid */
+.svc-grid{grid-template-columns:1fr;gap:0;border-top:1px solid var(--line-2)}
+.svc{background:none;border:0;border-radius:0;border-bottom:1px solid var(--line);padding:30px 0;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr) minmax(0,.8fr);grid-template-areas:"k u f" "h u f";column-gap:48px;row-gap:10px}
+.svc-k{grid-area:k;font-size:14.5px;font-weight:600;color:var(--gold-ink);gap:0}
+.svc h3{grid-area:h;font-size:26px}
+.svc ul{grid-area:u;align-self:start}
+.svc .for{grid-area:f;align-self:start;border-top:0;padding-top:0;margin-top:0}
+.svc li::before{width:6px;height:6px;margin-top:10px;border-radius:1px;transform:none}
+@media (max-width:980px){.svc{grid-template-columns:1fr;grid-template-areas:"k" "h" "u" "f";padding:26px 0}.svc .for{margin-top:4px}}
+.svc-more{margin-top:28px}
+
+/* Real sequences keep their numbers, set as figures, not badges */
+.stage-n{width:auto;height:auto;border:0;border-radius:0;font-family:var(--display);font-size:34px;line-height:1;color:var(--gold-ink)}
+.next li{grid-template-columns:24px 1fr}
+.next li::before{width:auto;height:auto;border:0;border-radius:0;font-family:var(--display);font-size:20px;line-height:1.2;display:block}
+
+/* Monogram tiles instead of avatar circles */
+.av{border-radius:6px}
+.av+.av{margin-left:-8px}
+.portrait{border-radius:var(--r)}
+.team-note i{border-radius:1px}
+/* Key figures in the display face */
+.finding .big,.proof-stats dt,.day-total strong{font-family:var(--display);font-weight:400;font-variant-numeric:lining-nums;letter-spacing:-.01em}
+.finding .big{font-size:34px}
+.av+.av{margin-left:4px}
+.av{border:0}
+/* Square aligns to the first line when a label wraps */
+.eyebrow{align-items:flex-start}
+.eyebrow::before{margin-top:.52em}
+@media (max-width:560px){.t-item{padding-inline:0}}
