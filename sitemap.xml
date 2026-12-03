@@ -6,11 +6,11 @@
   <url><loc>https://goldenda.com/da/</loc><lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://goldenda.com/"/>
     <xhtml:link rel="alternate" hreflang="da" href="https://goldenda.com/da/"/></url>
-  <url><loc>https://goldenda.com/process-xray.html</loc><lastmod>2026-12-02</lastmod></url>
-  <url><loc>https://goldenda.com/privacy.html</loc><lastmod>2026-12-02</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://goldenda.com/privacy.html"/>
-    <xhtml:link rel="alternate" hreflang="da" href="https://goldenda.com/da/privatliv.html"/></url>
-  <url><loc>https://goldenda.com/da/privatliv.html</loc><lastmod>2026-12-02</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://goldenda.com/privacy.html"/>
-    <xhtml:link rel="alternate" hreflang="da" href="https://goldenda.com/da/privatliv.html"/></url>
+  <url><loc>https://goldenda.com/process-xray/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://goldenda.com/privacy/</loc><lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://goldenda.com/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://goldenda.com/da/privatliv/"/></url>
+  <url><loc>https://goldenda.com/da/privatliv/</loc><lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://goldenda.com/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="da" href="https://goldenda.com/da/privatliv/"/></url>
 </urlset>

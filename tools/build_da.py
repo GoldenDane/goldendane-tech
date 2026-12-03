@@ -110,7 +110,7 @@ R = [
     # hero
     ('We automate the admin your team still does <em>by hand.</em>', 'Vi automatiserer det papirarbejde, jeres team stadig laver <em>i hånden.</em>', 1),
     ('Book a 30-minute call <span class="arr"', 'Book et opkald på 30 min. <span class="arr"', 1),
-    ('<a class="btn btn-ghost" href="process-xray.html">See a sample report</a>', '<a class="btn btn-ghost" href="../process-xray.html" hreflang="en">Se en eksempelrapport</a>', 1),
+    ('<a class="btn btn-ghost" href="/process-xray/">See a sample report</a>', '<a class="btn btn-ghost" href="/process-xray/" hreflang="en">Se en eksempelrapport</a>', 1),
 
     # hero mock
     ('aria-label="Examples of what GoldenDane systems do"', 'aria-label="Eksempler på, hvad GoldenDanes systemer gør"', 1),
@@ -249,8 +249,8 @@ R = [
      '<span class="big">18,4</span><h3>dage til løsning efter to eller flere overdragelser</h3><p>Sager, der blev løst af den første person, tog 1 dag. Hver ekstra overdragelse fulgte med en længere løsningstid.</p>', 1),
     ('<span class="big">49%</span><h3>of all handovers went through one person</h3><p>A bottleneck in busy weeks, and a risk whenever they\'re away.</p>',
      '<span class="big">49 %</span><h3>af alle overdragelser gik gennem én person</h3><p>En flaskehals i travle uger og en risiko, når personen er væk.</p>', 1),
-    ('<a class="btn btn-primary" href="process-xray.html">Read the full sample report <span class="arr" aria-hidden="true">→</span></a>',
-     '<a class="btn btn-primary" href="../process-xray.html" hreflang="en">Læs hele eksempelrapporten (på engelsk) <span class="arr" aria-hidden="true">→</span></a>', 1),
+    ('<a class="btn btn-primary" href="/process-xray/">Read the full sample report <span class="arr" aria-hidden="true">→</span></a>',
+     '<a class="btn btn-primary" href="/process-xray/" hreflang="en">Læs hele eksempelrapporten (på engelsk) <span class="arr" aria-hidden="true">→</span></a>', 1),
     ('data-topic="Process X-ray">Ask about an X-ray of your process</a>', 'data-topic="Process X-ray">Spørg om et X-ray af jeres proces</a>', 1),
 
     # how we work
@@ -340,8 +340,8 @@ R = [
     ('<label for="f-msg">Which task takes up your team\'s time?</label>', '<label for="f-msg">Hvilken opgave tager tid fra jeres team?</label>', 1),
     ('placeholder="e.g. We get 150 orders a week by email and type them into our ERP by hand."', 'placeholder="F.eks.: Vi får 150 ordrer om ugen på mail og taster dem ind i vores ERP i hånden."', 1),
     ('Send request <span class="arr"', 'Send forespørgsel <span class="arr"', 1),
-    ('This opens a pre-filled email to hello@goldenda.com from your own mail app. See our <a href="privacy.html">privacy notice</a>.',
-     'Knappen åbner en udfyldt mail til hello@goldenda.com i dit eget mailprogram. Se vores <a href="privatliv.html">privatlivspolitik</a>.', 1),
+    ('This opens a pre-filled email to hello@goldenda.com from your own mail app. See our <a href="/privacy/">privacy notice</a>.',
+     'Knappen åbner en udfyldt mail til hello@goldenda.com i dit eget mailprogram. Se vores <a href="/da/privatliv/">privatlivspolitik</a>.', 1),
     ('Your mail app should open with the message ready to send. If nothing opened, copy your note and email it to <b>hello@goldenda.com</b>. We reply within one working day.',
      'Dit mailprogram skulle nu åbne med beskeden klar til at sende. Hvis intet åbnede, så kopiér din besked og send den til <b>hello@goldenda.com</b>. Vi svarer inden for én arbejdsdag.', 1),
     ('<b>Founding clients</b>\n        <p>We have room for three founding clients: founding-client pricing on an X-ray or pilot, and both founders with you all the way. In return, we ask for honest feedback and, if we deliver, a reference.</p>',
@@ -351,8 +351,8 @@ R = [
     ('<h4>Company</h4>', '<h4>Virksomhed</h4>', 1),
     ('<li>Stengårds Allé 78<br>2800 Kongens Lyngby, Denmark</li>', '<li>Stengårds Allé 78<br>2800 Kongens Lyngby</li>', 1),
     ('<h4>Explore</h4>', '<h4>Mere</h4>', 1),
-    ('<li><a href="#what">What we do</a></li>\n        <li><a href="#services">Use cases</a></li>\n        <li><a href="process-xray.html">Sample Process X-ray</a></li>\n        <li><a href="#how">How we work</a></li>\n        <li><a href="privacy.html">Privacy</a></li>\n        <li><a href="da/" hreflang="da" lang="da">Dansk</a></li>',
-     '<li><a href="#what">Det gør vi</a></li>\n        <li><a href="#services">Anvendelser</a></li>\n        <li><a href="../process-xray.html" hreflang="en">Eksempel på Process X-ray (engelsk)</a></li>\n        <li><a href="#how">Sådan arbejder vi</a></li>\n        <li><a href="privatliv.html">Privatliv</a></li>\n        <li><a href="../" hreflang="en" lang="en">English</a></li>', 1),
+    ('<li><a href="#what">What we do</a></li>\n        <li><a href="#services">Use cases</a></li>\n        <li><a href="/process-xray/">Sample Process X-ray</a></li>\n        <li><a href="#how">How we work</a></li>\n        <li><a href="/privacy/">Privacy</a></li>\n        <li><a href="da/" hreflang="da" lang="da">Dansk</a></li>',
+     '<li><a href="#what">Det gør vi</a></li>\n        <li><a href="#services">Anvendelser</a></li>\n        <li><a href="/process-xray/" hreflang="en">Eksempel på Process X-ray (engelsk)</a></li>\n        <li><a href="#how">Sådan arbejder vi</a></li>\n        <li><a href="/da/privatliv/">Privatliv</a></li>\n        <li><a href="../" hreflang="en" lang="en">English</a></li>', 1),
     ('<span>No cookies, no tracking on this site.</span>', '<span>Ingen cookies og ingen sporing på dette website.</span>', 1),
     ('<script src="assets/site.js?v=20261202d"></script>', '<script src="../assets/site.js?v=20261202d"></script>', 1),
     # repositioning (Dec 2026): advise, build, run; use cases; spec-to-quote demo

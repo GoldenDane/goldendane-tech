@@ -6,10 +6,10 @@ Static site for GoldenDane ApS, served by GitHub Pages (custom domain in `CNAME`
 |---|---|
 | `index.html` | Home page (English). Structure follows a cold-called visitor's questions: what is this → can I trust them → what do they do → proof → how it works → who they are → contact. |
 | `da/index.html` | Home page (Danish). **Generated** from `index.html` by `python3 tools/build_da.py`: edit the English page, then run the script. It stops and names any English text it can no longer find, so add or update the Danish line in `tools/build_da.py` when you change copy. |
-| `da/privatliv.html` | Danish privacy notice. Keep it in sync with `privacy.html`. |
+| `da/privatliv/index.html` | Danish privacy notice. Keep it in sync with `privacy/index.html`. |
 | `assets/site.css`, `assets/site.js` | Styles and script shared by both home pages. The script picks Danish or English interface text from `<html lang>`. |
-| `process-xray.html` | Sample Process X-ray report on public help-desk data. |
-| `privacy.html` | Privacy notice. Keep it in sync if you add analytics, forms or third-party scripts. |
+| `process-xray/index.html` | Sample Process X-ray report on public help-desk data. |
+| `privacy/index.html` | Privacy notice. Keep it in sync if you add analytics, forms or third-party scripts. |
 | `assets/fonts.css`, `assets/fonts/` | Self-hosted Fraunces and IBM Plex (SIL OFL). No requests to Google. |
 | `assets/brand/` | Logo files: the mark alone and the full logo, as SVG (for print and design tools) and PNG (for email signatures, documents, slides). Use the `-on-dark` versions on dark backgrounds. |
 | `assets/favicon.svg`, `*.png` | Icons and social-share images (`og-image.png`, `og-image-da.png`). |
