@@ -85,7 +85,7 @@ HEAD = f"""<html lang="da">
 <script type="application/ld+json">
 {json.dumps(faq, ensure_ascii=False)}
 </script>
-<link rel="stylesheet" href="../assets/site.css?v=20261203c">
+<link rel="stylesheet" href="../assets/site.css?v=20261203a">
 </head>"""
 
 head_start = src.index('<html lang="en">')
@@ -317,7 +317,7 @@ R = [
     ('<li><a href="#what">What we do</a></li>\n        <li><a href="#services">Use cases</a></li>\n        <li><a href="/process-xray/">Sample Process X-ray</a></li>\n        <li><a href="#how">How we work</a></li>\n        <li><a href="/privacy/">Privacy</a></li>\n        <li><a href="da/" hreflang="da" lang="da">Dansk</a></li>',
      '<li><a href="#what">Det gør vi</a></li>\n        <li><a href="#services">Anvendelser</a></li>\n        <li><a href="/process-xray/" hreflang="en">Eksempel på Process X-ray (engelsk)</a></li>\n        <li><a href="#how">Sådan arbejder vi</a></li>\n        <li><a href="/da/privatliv/">Privatliv</a></li>\n        <li><a href="../" hreflang="en" lang="en">English</a></li>', 1),
     ('<span>No cookies, no tracking on this site.</span>', '<span>Ingen cookies og ingen sporing på dette website.</span>', 1),
-    ('<script src="assets/site.js?v=20261203c"></script>', '<script src="../assets/site.js?v=20261203c"></script>', 1),
+    ('<script src="assets/site.js?v=20261203a"></script>', '<script src="../assets/site.js?v=20261203a"></script>', 1),
     # repositioning (Dec 2026): advise, build, run; use cases; spec-to-quote demo
     ('<li><a href="#what">What we do</a></li>\n        <li><a href="#services">Use cases</a></li>\n        <li><a href="#how">How we work</a></li>\n        <li><a href="#team">Team</a></li>\n        <li><a href="#faq">FAQ</a></li>',
      '<li><a href="#what">Det gør vi</a></li>\n        <li><a href="#services">Anvendelser</a></li>\n        <li><a href="#how">Sådan arbejder vi</a></li>\n        <li><a href="#team">Team</a></li>\n        <li><a href="#faq">Spørgsmål</a></li>', 1),
